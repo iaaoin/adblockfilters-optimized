@@ -3,9 +3,9 @@
 ! Description: 适用于 AdGuard、AdGuardHome 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdnslite.txt
-! Version: 20261129123027
-! Last modified: 2026/11/29 12:30:27
-! Blocked domains: 5438
+! Version: 20261130003710
+! Last modified: 2026/11/30 00:37:10
+! Blocked domains: 5437
 ! unBlocked domains: 15
 !
 ||kwflvcdn.000dn.com^
@@ -157,7 +157,6 @@
 ||mclean.f.360.cn^
 ||msch.f.360.cn^
 ||mvconf.f.360.cn^
-||openbox.mobilem.360.cn^
 ||papi.look.360.cn^
 ||pscan.f.360.cn^
 ||pub.se.360.cn^
@@ -383,6 +382,7 @@
 ||xadsmartget.adgain.cn^
 ||adhdsb.cn^
 ||sdk.adhuanxiao.com^
+||adidas-gazelle.fr^
 ||sa.adidas.cn^
 ||adinall.com^
 ||adintl.cn^
@@ -1142,7 +1142,6 @@
 ||cobitoy.com^
 ||1.codesdq.com^
 ||reportwest-midas.codmwest.com^
-||coletelor-fancorier.my^
 ||guif.coloros.com^
 ||guif-eu.coloros.com^
 ||icota-eu.coloros.com^
@@ -1887,7 +1886,6 @@
 ||guzsjdl.cn^
 ||gw7jpuouik.com^
 ||res.gwifi.com.cn^
-||gwmrb.cn^
 ||gwrpceo.cn^
 ||gxdowell.cn^
 ||gxgbvmg.cn^
@@ -2084,9 +2082,10 @@
 ||auth-phone-afr.hismarttv.com^
 ||auth-phone-ap.hismarttv.com^
 ||auth-sa.hismarttv.com^
+||boost-cmp.hismarttv.com^
 ||cdn-plugin-sync-upgrade-juui.hismarttv.com^
-||imp-cmp.hismarttv.com^
 ||loading-cmp.hismarttv.com^
+||msg-cmp.hismarttv.com^
 ||msg-em.hismarttv.com^
 ||msg-na.hismarttv.com^
 ||paster-cmp.hismarttv.com^
@@ -2168,7 +2167,6 @@
 ||api.hpplay.com.cn^
 ||cdn.hpplay.com.cn^
 ||h5.hpplay.com.cn^
-||leboapi.hpplay.com.cn^
 ||hqcqz2.cn^
 ||supertest.hqsmartcloud.com^
 ||support.hqts.com^
@@ -2470,6 +2468,7 @@
 ||jm3uvitq0.com^
 ||jmgehn.cn^
 ||www.jmine.cn^
+||ub1.job592.com^
 ||yqg.jobui.com^
 ||jollyspring.com^
 ||email-ap.joneslanglasalle.com.cn^
@@ -2489,7 +2488,6 @@
 ||fpb1.jsq886.com^
 ||jszctech.com^
 ||app-analytics.jtexpress.com.cn^
-||lm10111.jtrincc.cn^
 ||juandou.com^
 ||analytics.julebu.co^
 ||junshi8181.com^
@@ -3059,9 +3057,7 @@
 ||tc.mnbvcxzq.com^
 ||mngjrn.cn^
 ||mnkan.com^
-||mnpbxjq.cn^
 ||g.mnw.cn^
-||mnzvtwd.cn^
 ||mob.com^
 ||api.mobcells.com^
 ||mobgi.com^
@@ -3172,7 +3168,6 @@
 ||nkscdn.com^
 ||ad.nmjsjs.com^
 ||nnuc.cn^
-||offers.nordvpn.com^
 ||analytics.notegen.top^
 ||web.novogene.com^
 ||grow.nowcoder.com^
@@ -3353,6 +3348,7 @@
 ||ptmabek.cn^
 ||ptzpaxq7bu.com^
 ||pufhzpt.cn^
+||puma-france.fr^
 ||pig.pupuapi.com^
 ||pure-baby.shop^
 ||purpose36.com^
@@ -3651,6 +3647,7 @@
 ||log.flight.qunar.com^
 ||qreport.qunar.com^
 ||userimg.qunar.com^
+||a.qunzou.com^
 ||vn-ebay.quxlpuj.cn^
 ||api.qvpublish.com^
 ||msg.qy.net^
@@ -4248,7 +4245,6 @@
 ||thinkingdata.cn^
 ||trk.thomas-pump.cn^
 ||trail.thomsonreuters.cn^
-||thoungoofeed.net^
 ||tracking.mail.ti.com.cn^
 ||tianjimedia.com^
 ||tianmidian.com^
@@ -4488,6 +4484,7 @@
 ||tx-p2p-pull.video-voip.com^
 ||ws-p2p-pull.video-voip.com^
 ||vigyn4gpx.com^
+||n-st.vip.com^
 ||in.vipliangmei.com^
 ||smetrics.visitsingapore.com.cn^
 ||adlog.vivo.com^
@@ -4828,7 +4825,6 @@
 ||wiyun.com^
 ||wj8i1rlp2b.com^
 ||static.wjxcdn.com^
-||h1.wk2.com^
 ||wkanx.com^
 ||lm1.wkpcw.cn^
 ||p.wktfkj.com^
@@ -5058,6 +5054,7 @@
 ||xn--2qu92fhtxsxexqab.xn--fiqs8s^
 ||xn--2qux23cwrdmnaz3gj3w.xn--fiqs8s^
 ||xn--2ss830adjbqy7h.xn--fiqs8s^
+||xn--m7r781dz66a.cn^
 ||xn--wxtr9fwyxk9c.xn--fiqs8s^
 ||xn--wxtr9fwyxk9co4hbua.xn--fiqs8s^
 ||xn--zw0autp42d.cn^
@@ -5143,6 +5140,7 @@
 ||mb.yidianzixun.com^
 ||static-ssp.yidianzixun.com^
 ||bd1.yidu.cc^
+||yijfdsu.cn^
 ||yijifen.com^
 ||yijirecovery.com^
 ||fg.yilianqing.com^
@@ -5285,6 +5283,7 @@
 ||z9sab7vr0b.com^
 ||zakladyboleslawieconsale.shop^
 ||zakladyboleslawiecvalue.shop^
+||px.za.zaloapp.com^
 ||ad.zamae.cn^
 ||zamplus.com^
 ||zantainet.com^
