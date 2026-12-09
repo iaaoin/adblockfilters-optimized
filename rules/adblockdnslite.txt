@@ -3,9 +3,9 @@
 ! Description: 适用于 AdGuard、AdGuardHome 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdnslite.txt
-! Version: 20261208165806
-! Last modified: 2026/12/08 16:58:06
-! Blocked domains: 5395
+! Version: 20261209093058
+! Last modified: 2026/12/09 09:30:58
+! Blocked domains: 5411
 ! unBlocked domains: 15
 !
 ||kwflvcdn.000dn.com^
@@ -171,7 +171,6 @@
 ||msch.f.360.cn^
 ||msoftdl.360.cn^
 ||mvconf.f.360.cn^
-||openbox.mobilem.360.cn^
 ||papi.look.360.cn^
 ||pscan.f.360.cn^
 ||pub.se.360.cn^
@@ -514,7 +513,6 @@
 ||jpay.aliapp.com^
 ||cdn.ynuf.aliapp.org^
 ||umdc.aliapp.org^
-||us.ynuf.aliapp.org^
 ||abtest.alibaba.com^
 ||adashx.ut.alibaba.com^
 ||aplus.alibaba.com^
@@ -644,6 +642,7 @@
 ||yanjiapi.antutu.net^
 ||anysdk.com^
 ||aoqinglv.cn^
+||wxhawk.aoscdn.com^
 ||log-pub-hk.aoshitang.com^
 ||aosldz.com^
 ||apdfmhp.cn^
@@ -1035,6 +1034,7 @@
 ||tvuser-ch.cedock.com^
 ||ceremony79.com^
 ||cgigc.com.cn^
+||chabeihu.hl.cn^
 ||ads.adagent.chacha.com^
 ||metrics.chacha.com^
 ||tracking.chacha.com^
@@ -1047,6 +1047,7 @@
 ||yong.chazidian.com^
 ||load.data.chcnav.com^
 ||bdasd.chdbook.cn^
+||che.com^
 ||www.checkpics.com^
 ||logs.chelaile.net.cn^
 ||chemdraw.com.cn^
@@ -1153,8 +1154,6 @@
 ||moa-upload-online.coloros.com^
 ||moa-upload-online-in.coloros.com^
 ||smartcard.apps.coloros.com^
-||smartcardf-eu.apps.coloros.com^
-||smartcardf.apps.coloros.com^
 ||iadsdk.apple.com.akadns.net^
 ||wangsu-smetrics.redhat.com.edgekey.net^
 ||trk.compair.com.cn^
@@ -1598,6 +1597,7 @@
 ||feitian001.com^
 ||data-api.fenbi.com^
 ||api-fp-retry-bj.fengkongcloud.com^
+||api-fp-retry-na.fengkongcloud.com^
 ||api-fp-retry-sa.fengkongcloud.com^
 ||cloudconf.fengkongcloud.com^
 ||fp-it.fengkongcloud.com^
@@ -1649,6 +1649,7 @@
 ||smetrics.sandbox.ford.com^
 ||forestseasons.com.cn^
 ||fotao9.com^
+||ad.foxitreader.cn^
 ||frontier100-toutiao-lf.fqnovel.com^
 ||log0-applog-lf.fqnovel.com^
 ||log3-applog-lf.fqnovel.com^
@@ -1880,6 +1881,7 @@
 ||images.newsletter.hach.com.cn^
 ||hacker.com.cn^
 ||haejkmm.cn^
+||countly-rel-usa.haimacloud.com^
 ||go.hangzhou.com.cn^
 ||hanlanad.com^
 ||s1.hanlinzhijia.com^
@@ -1899,6 +1901,7 @@
 ||hczzw.com^
 ||hdrhsy.cn^
 ||hechaocheng.cn^
+||ad.hefei.cc^
 ||heheshield.com^
 ||heima8.com^
 ||fingerprint-upload.hellobike.com^
@@ -2711,6 +2714,7 @@
 ||banana.le.com^
 ||cherry.le.com^
 ||stat.le.com^
+||ld-analytics.leadongcdn.com^
 ||ledger-nano.com^
 ||ledger.net.cn^
 ||ads-api-o.api.leiniao.com^
@@ -2840,6 +2844,7 @@
 ||metrics.mathworks.cn^
 ||smetrics.mathworks.cn^
 ||mm.maxthon.cn^
+||mazarine-ap.com^
 ||mbai.cn^
 ||mbaobao.com^
 ||bidder.mdspinc.com^
@@ -2850,6 +2855,7 @@
 ||mediav.com^
 ||tr.email.medicalexpo.com^
 ||medproad.com^
+||megajoy.com^
 ||megatizer.com^
 ||meihu56.cn^
 ||eco-api.meiqia.com^
@@ -2924,6 +2930,7 @@
 ||fr.tv.global.mi.com^
 ||gb.tv.global.mi.com^
 ||gr.tv.global.mi.com^
+||h5.tv.mi.com^
 ||hk.tv.global.mi.com^
 ||hr.tv.global.mi.com^
 ||hu.tv.global.mi.com^
@@ -2956,6 +2963,7 @@
 ||microad-cn.com^
 ||stat.microvirt.com^
 ||pylon.micstatic.com^
+||ld-analytics.micyjz.com^
 ||track.midway.run^
 ||app.log.nf.migu.cn^
 ||uem.migu.cn^
@@ -2972,6 +2980,7 @@
 ||log-upload-os.mihoyo.com^
 ||reksaidnslog.security.mihoyo.com^
 ||trk.miltonroy.com.cn^
+||ad.mingruidata.com^
 ||mintegral.com^
 ||insight.mintel.com^
 ||wm.mipcdn.com^
@@ -3201,7 +3210,6 @@
 ||ojg8sflgl.com^
 ||analytics.okorder.com^
 ||oldulgk.cn^
-||www.omega-performance.com.cn^
 ||oneapm.com^
 ||onelnk.com^
 ||click.oneplus.cn^
@@ -3326,7 +3334,6 @@
 ||proewildfire.cn^
 ||info.protiviti.com.cn^
 ||dm.pstatp.com^
-||pb3.pstatp.com^
 ||sf1-ttcdn-tos.pstatp.com^
 ||sf3-ttcdn-tos.pstatp.com^
 ||ptengine.cn^
@@ -3451,6 +3458,7 @@
 ||cc.map.qq.com^
 ||cfg.imtt.qq.com^
 ||commdata.v.qq.com^
+||data.qq.com^
 ||dmplog.qq.com^
 ||dnet.mb.qq.com^
 ||dns.weixin.qq.com^
@@ -3673,6 +3681,7 @@
 ||renzhen8.cn^
 ||api.revenuads.com^
 ||info.revvity.cn^
+||info.revvity.com.cn^
 ||track.msadcenter.rfjq.com^
 ||richh.cn^
 ||ad.richmob.cn^
@@ -3850,6 +3859,7 @@
 ||sirsplajp.com^
 ||analytics.sixt.cn^
 ||1.sj33.net^
+||sjds.net^
 ||sjoy7rq.cn^
 ||ads.skktec.com^
 ||static-us-img.skywork.ai^
@@ -3888,6 +3898,7 @@
 ||sms.info.smart.com^
 ||smucdn.com^
 ||errortracking.snapp.site^
+||ad.snappea.com^
 ||sensors.snappea.com^
 ||misc.api.snaptube.app^
 ||sensors.snaptube.app^
@@ -4454,6 +4465,7 @@
 ||adlog.vivo.com^
 ||ads-api.vivo.com^
 ||bhwkju.vivo.com^
+||data-es.vivo.com^
 ||adlog.vivo.com.cn^
 ||adreq.vivo.com.cn^
 ||ads-marketing-vivofs.vivo.com.cn^
@@ -4630,6 +4642,7 @@
 ||onrt-stsdk.vivoglobal.com^
 ||ru-album-api.vivoglobal.com^
 ||ru-analyzer-appstore.vivoglobal.com^
+||ru-api-stsdk.vivoglobal.com^
 ||ru-commonitor-stsdk.vivoglobal.com^
 ||ru-comonrt-stsdk.vivoglobal.com^
 ||ru-comort-stsdk.vivoglobal.com^
@@ -5031,6 +5044,7 @@
 ||xssncc2tv.com^
 ||xt8esrr.com^
 ||ad.xtdrug.com^
+||xtianqi.com.cn^
 ||xtjpdfr.cn^
 ||ad.xuanheng03.cn^
 ||xueaaaw.cn^
@@ -5060,6 +5074,7 @@
 ||a.xywy.com^
 ||bdmjs.xywy.com^
 ||hao123.xywy.com^
+||xznkjzx.cn^
 ||xzswn87hm.com^
 ||bmjs.xzw.com^
 ||y0764.cn^
@@ -5070,6 +5085,7 @@
 ||advertising.yahoo.com^
 ||yahoo.com.cn^
 ||adtech.yahooinc.com^
+||cmta.yangkeduo.com^
 ||ta.yangkeduo.com^
 ||img.yangshengtang123.com^
 ||ca.yangshengtv.com^
