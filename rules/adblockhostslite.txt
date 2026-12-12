@@ -3,9 +3,9 @@
 # Description: 适用于 hosts 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockhostslite.txt
-# Version: 20261212085722
-# Last modified: 2026/12/12 08:57:22
-# Blocked domains: 5370
+# Version: 20261213072951
+# Last modified: 2026/12/13 07:29:51
+# Blocked domains: 5386
 #
 127.0.0.1	localhost
 127.0.0.1	localhost.localdomain
@@ -889,6 +889,8 @@ ff02::3	ip6-allhosts
 0.0.0.0	banmamedia.com
 0.0.0.0	midinfo.baofeng.com
 0.0.0.0	ploy.baofeng.net
+0.0.0.0	a.baomihua.com
+0.0.0.0	djs.baomihua.com
 0.0.0.0	resource.baomihua.com
 0.0.0.0	bartender.cc
 0.0.0.0	baycode.cn
@@ -1262,6 +1264,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	pv.datacaciques.com
 0.0.0.0	adsmartget.datads.cn
 0.0.0.0	datamaster.com.cn
+0.0.0.0	matomo.datasanalytics.com
 0.0.0.0	jc1.dayfund.com.cn
 0.0.0.0	bun1.dayi.org.cn
 0.0.0.0	dazhantai.com
@@ -1358,6 +1361,12 @@ ff02::3	ip6-allhosts
 0.0.0.0	dhlecers.cc
 0.0.0.0	dhlepicers.cc
 0.0.0.0	dhlepscers.cc
+0.0.0.0	dhliecers.cc
+0.0.0.0	dhlirstoaw.cc
+0.0.0.0	dhllrstoaw.cc
+0.0.0.0	dhlrrstoaw.cc
+0.0.0.0	dhlrsstoaw.cc
+0.0.0.0	dhlrsttoaw.cc
 0.0.0.0	dialogue32.com
 0.0.0.0	catfront.dianping.com
 0.0.0.0	dianru.com
@@ -1601,6 +1610,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	smetrics.fcbarcelona.cn
 0.0.0.0	dsp.fcbox.com
 0.0.0.0	hugelog.fcbox.com
+0.0.0.0	fdhvczd.cn
 0.0.0.0	1.feihua.com
 0.0.0.0	wmeng.feihuadns.com
 0.0.0.0	feitian001.com
@@ -1891,6 +1901,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	hacker.com.cn
 0.0.0.0	haejkmm.cn
 0.0.0.0	countly-rel-usa.haimacloud.com
+0.0.0.0	countly.haimawan.com
 0.0.0.0	go.hangzhou.com.cn
 0.0.0.0	hanlanad.com
 0.0.0.0	s1.hanlinzhijia.com
@@ -2436,6 +2447,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	target.ads.jihuoniao.com
 0.0.0.0	wuliao.jingyanben.com
 0.0.0.0	adx-api.jinmo.tech
+0.0.0.0	www.jipinyouwu.com
 0.0.0.0	jiuyuntian3.cn
 0.0.0.0	jjyx.com
 0.0.0.0	jknrwe.cn
@@ -2689,6 +2701,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	cherry.le.com
 0.0.0.0	stat.le.com
 0.0.0.0	ld-analytics.leadongcdn.com
+0.0.0.0	ledger-nano.com
 0.0.0.0	ledger.net.cn
 0.0.0.0	ads-api-o.api.leiniao.com
 0.0.0.0	ctv-ads.api.leiniao.com
@@ -3146,7 +3159,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	ntfsformac.cc
 0.0.0.0	ntfsformac.cn
 0.0.0.0	pdns.nudt.edu.cn
-0.0.0.0	synad2.nuffnang.com.cn
 0.0.0.0	c.nuhcpf.com
 0.0.0.0	log.nuomi.com
 0.0.0.0	metric.nuonuo.com
@@ -3854,6 +3866,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	sms.info.smart.com
 0.0.0.0	smucdn.com
 0.0.0.0	errortracking.snapp.site
+0.0.0.0	ad.snappea.com
 0.0.0.0	sensors.snappea.com
 0.0.0.0	misc.api.snaptube.app
 0.0.0.0	sensors.snaptube.app
@@ -4057,6 +4070,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	hybrid.miniapp.taobao.com
 0.0.0.0	m-adash.m.taobao.com
 0.0.0.0	m.simba.taobao.com
+0.0.0.0	mclick.simba.taobao.com
 0.0.0.0	nbsdk-baichuan.taobao.com
 0.0.0.0	openjmacs.m.taobao.com
 0.0.0.0	pcookie.taobao.com
@@ -4241,11 +4255,13 @@ ff02::3	ip6-allhosts
 0.0.0.0	truly0-nisi31.cfd
 0.0.0.0	truly1-aut11.cfd
 0.0.0.0	truly1-sit6.cfd
+0.0.0.0	truly2-est68.cfd
 0.0.0.0	truly3-dolores2.cfd
 0.0.0.0	truly3-tempore86.cfd
 0.0.0.0	truly4-perferendis49.cfd
 0.0.0.0	truly4-sit45.cfd
 0.0.0.0	truly4-totam99.cfd
+0.0.0.0	truly5-nulla49.cfd
 0.0.0.0	truly5-voluptates46.cfd
 0.0.0.0	truly6-sed84.cfd
 0.0.0.0	truly7-rerum96.cfd
@@ -4950,6 +4966,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	statistic.xiaoxiezi886.cn
 0.0.0.0	xiaoxiuapp.com
 0.0.0.0	xiaoyange.cn
+0.0.0.0	log.xiaoyi.com
 0.0.0.0	log.eu.xiaoyi.com
 0.0.0.0	log.us.xiaoyi.com
 0.0.0.0	ad-sdk.altamob.xiaoying.co
@@ -5282,7 +5299,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	lego.zhuanzhuan.com
 0.0.0.0	lego-tech.zhuanzhuan.com
 0.0.0.0	zhugeapi.net
-0.0.0.0	zhugeio.com
 0.0.0.0	fdfda.zhuzhai.com
 0.0.0.0	abtest3-misc-hl.zijieapi.com
 0.0.0.0	abtest3-misc-lf.zijieapi.com
