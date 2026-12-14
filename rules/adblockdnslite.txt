@@ -3,9 +3,9 @@
 ! Description: 适用于 AdGuard、AdGuardHome 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdnslite.txt
-! Version: 20261213184334
-! Last modified: 2026/12/13 18:43:34
-! Blocked domains: 5386
+! Version: 20261214135900
+! Last modified: 2026/12/14 13:59:00
+! Blocked domains: 5356
 ! unBlocked domains: 15
 !
 ||kwflvcdn.000dn.com^
@@ -511,7 +511,6 @@
 ||jpay.aliapp.com^
 ||cdn.ynuf.aliapp.org^
 ||umdc.aliapp.org^
-||us.ynuf.aliapp.org^
 ||abtest.alibaba.com^
 ||adashx.ut.alibaba.com^
 ||aplus.alibaba.com^
@@ -1302,9 +1301,6 @@
 ||0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn^
 ||adx-dra-op-dbankcloud-com-dra.appacc.dbankedge.cn^
 ||adx-dra-op-dbankcloud-com-dra.edge.dbankedge.cn^
-||adx-dra-op-dbankcloud-com-dra.region.dbankedge.cn^
-||adx-dra-op-hicloud-com-dra.appacc.dbankedge.cn^
-||adx-dra-op-hicloud-com-dra.region.dbankedge.cn^
 ||events-dra-op-dbankcloud-cn-dra.appacc.dbankedge.cn^
 ||events-dra-op-dbankcloud-cn-dra.region.dbankedge.cn^
 ||events-dra-op-dbankcloud-com-dra.appacc.dbankedge.cn^
@@ -1315,10 +1311,8 @@
 ||events-dre-op-dbankcloud-com-dre.appacc-region.dbankedge.cn^
 ||events-dre-op-hicloud-com-dre.appacc.dbankedge.cn^
 ||hisearch-dra-dt-dbankcloud-com-dra.appacc.dbankedge.cn^
-||hisearch-dra-dt-dbankcloud-com-dra.appacc-region.dbankedge.cn^
 ||metrics1-data-hicloud-com.gere.dbankedge.cn^
 ||metrics1-drcn-dt-dbankcloud-cn.gere.dbankedge.cn^
-||adx-dre-op-hicloud-com-dre.appacc.dbankedge.net^
 ||engine.dcad01.com^
 ||xcx.dcad01.com^
 ||ddapp.cn^
@@ -1375,7 +1369,6 @@
 ||xs.dmzj.com^
 ||dncvj.cn^
 ||sp.dnqc.com^
-||vhs.wwstat.com.eo.dnse0.com^
 ||collect-ca.moomoobull.com.eo.dnse2.com^
 ||collect-my.moomoobull.com.eo.dnse2.com^
 ||collect-sg.moomoobull.com.eo.dnse2.com^
@@ -1492,19 +1485,15 @@
 ||same.eastmoney.com^
 ||easyrecoverychina.com^
 ||easytomessage.com^
-||eazypark.asia^
 ||eblnzoq.cn^
 ||jb.ecar168.cn^
-||log9-normal-c-useast1a.tiktokv.com.ecdnx.com^
 ||bth-inmotion-relay-dp0gttidu72m.edgeone.dev^
-||build-flex-ttg-dpgzqjmv7a1i.edgeone.dev^
 ||fedexexpressworldwide-dppndrdvej54.edgeone.dev^
 ||firstverificattionsettingsi-dpxrca6view0.edgeone.dev^
 ||garage-intense-polar.edgeone.dev^
 ||interiaplzerostore.edgeone.dev^
 ||logical-azure-prshdbmj.edgeone.dev^
 ||mailsemailveirifucationofrsettings-dpgk7yxwdg6m.edgeone.dev^
-||managpoztaopl.edgeone.dev^
 ||omo231-dpec6u22tol4.edgeone.dev^
 ||outlookdformocummentorder-dpd1m72zp826.edgeone.dev^
 ||rdghjhktgn-dprbztzfr2ic.edgeone.dev^
@@ -1530,7 +1519,6 @@
 ||app-monitor.ele.me^
 ||client-api.ele.me^
 ||grand.ele.me^
-||advert-server.elecfans.com^
 ||smetrics.element14.cn^
 ||target.element14.cn^
 ||metrics.ellechina.com^
@@ -2003,7 +1991,6 @@
 ||sdd.hi1718.com^
 ||adx-dra.op.hicloud.com^
 ||adx-dre.op.hicloud.com^
-||adx-drru.op.hicloud.com^
 ||connect-dre.hispace.hicloud.com^
 ||data.hicloud.com^
 ||events-dra.op.hicloud.com^
@@ -2281,7 +2268,6 @@
 ||link.infineon.cn^
 ||wol-user-analytics.infoplaza.workers.dev^
 ||trk.ingersollrandproducts.cn^
-||umami.ikxin.com.a1.initdd.com^
 ||trk-esa-ob-sgp-gs-trickcal.bilibiligame.net.a1.initxa.com^
 ||apidns.kwd.inkuai.com^
 ||httpdns.kwd.inkuai.com^
@@ -3124,6 +3110,7 @@
 ||nhcdn.cn^
 ||nhnsoh.cn^
 ||nhuk707eex.com^
+||analytics.nike.com.cn^
 ||nike666.com^
 ||ninebox.cn^
 ||down.nishuoa.com^
@@ -3503,7 +3490,6 @@
 ||scdown.qq.com^
 ||sdkconfig.video.qq.com^
 ||sdksp.video.qq.com^
-||sec.video.qq.com^
 ||show-msgch.qq.com^
 ||sngapm.qq.com^
 ||sngmta.qq.com^
@@ -3663,7 +3649,6 @@
 ||o.rosettastone.cn^
 ||rovz7ekw3r.com^
 ||rpahyhn.cn^
-||rrituals.shop^
 ||rsturo.bond^
 ||rsvqlz.cn^
 ||rtbasia.com^
@@ -3813,7 +3798,6 @@
 ||rs.sinajs.cn^
 ||tjs.sjs.sinajs.cn^
 ||sinawap.com^
-||sincerehomegoods.shop^
 ||mail.siom.ac.cn^
 ||sirsplajp.com^
 ||analytics.sixt.cn^
@@ -4056,7 +4040,6 @@
 ||hybrid.miniapp.taobao.com^
 ||m-adash.m.taobao.com^
 ||m.simba.taobao.com^
-||mclick.simba.taobao.com^
 ||nbsdk-baichuan.taobao.com^
 ||openjmacs.m.taobao.com^
 ||pcookie.taobao.com^
@@ -4240,7 +4223,6 @@
 ||ta.trs.cn^
 ||truly0-nisi31.cfd^
 ||truly1-aut11.cfd^
-||truly1-sit6.cfd^
 ||truly2-est68.cfd^
 ||truly3-dolores2.cfd^
 ||truly3-tempore86.cfd^
@@ -4252,7 +4234,7 @@
 ||truly6-sed84.cfd^
 ||truly7-rerum96.cfd^
 ||truly8-alias34.cfd^
-||truly8-explicabo4.cfd^
+||truly8-et66.cfd^
 ||truly9-blanditiis50.cfd^
 ||truly9-est42.cfd^
 ||truly9-id80.cfd^
@@ -4428,7 +4410,6 @@
 ||adsdk.vivo.com.cn^
 ||adxlog.vivo.com.cn^
 ||adxlog-adnet.vivo.com.cn^
-||adxstatic.vivo.com.cn^
 ||appstore-trace-h5sdk.vivo.com.cn^
 ||az.appstore.vivo.com.cn^
 ||brandadsstatic.vivo.com.cn^
@@ -4743,8 +4724,6 @@
 ||badjs.weixinbridge.com^
 ||ads.welltalky.cn^
 ||code.wenbanzhu.com^
-||ad.weplayer.cc^
-||crosspromotion.weplayer.cc^
 ||count.west263.com^
 ||perfsight.wetest.net^
 ||htrace.wetvinfo.com^
@@ -4797,16 +4776,7 @@
 ||wsds.cn^
 ||mlog.wangsu.com.wswebcdn.com^
 ||wtisvzk.cc^
-||wtssvzk.cc^
-||wtsvzb.click^
-||wtsvzc.click^
-||wtsvzd.click^
-||wtsvzg.click^
-||wtsvzh.click^
-||wtsvzj.click^
 ||wtsvzk.click^
-||wtsvzl.click^
-||wtsvzm.click^
 ||wtsvzn.click^
 ||wtsvzq.click^
 ||wtsvzv.click^
@@ -5241,7 +5211,6 @@
 ||zantainet.com^
 ||xue.zbyw.cn^
 ||log.zcool.com.cn^
-||detaillog-eu-base.zego.im^
 ||detaillog-all.zegocloud.com^
 ||api-analytics.zepp.com^
 ||api-analytics-cn3.zepp.com^
@@ -5285,6 +5254,7 @@
 ||lego.zhuanzhuan.com^
 ||lego-tech.zhuanzhuan.com^
 ||zhugeapi.net^
+||zhugeio.com^
 ||fdfda.zhuzhai.com^
 ||abtest3-misc-hl.zijieapi.com^
 ||abtest3-misc-lf.zijieapi.com^
