@@ -3,9 +3,9 @@
 # Description: 适用于 hosts 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockhostslite.txt
-# Version: 20261220104634
-# Last modified: 2026/12/20 10:46:34
-# Blocked domains: 5399
+# Version: 20261220215614
+# Last modified: 2026/12/20 21:56:14
+# Blocked domains: 5410
 #
 127.0.0.1	localhost
 127.0.0.1	localhost.localdomain
@@ -138,6 +138,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	1s8zfj6p4.com
 0.0.0.0	1tlm.cn
 0.0.0.0	1tvg524vih.com
+0.0.0.0	1wkg.cn
 0.0.0.0	www.wowjs.1www.cn
 0.0.0.0	20091222.com
 0.0.0.0	210189.com
@@ -190,7 +191,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	pscan.f.360.cn
 0.0.0.0	pub.se.360.cn
 0.0.0.0	qurl.f.360.cn
-0.0.0.0	s.360.cn
 0.0.0.0	s.f.360.cn
 0.0.0.0	soft.data.weather.360.cn
 0.0.0.0	stat.m.360.cn
@@ -282,6 +282,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	54kefu.net
 0.0.0.0	55.la
 0.0.0.0	555sq.com.cn
+0.0.0.0	5566333.cn
 0.0.0.0	55726zubo56686.com
 0.0.0.0	acs.56.com
 0.0.0.0	acs.agent.56.com
@@ -412,6 +413,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ad7.com
 0.0.0.0	adbxb.com
 0.0.0.0	adcome.cn
+0.0.0.0	addsoprtoutlet.shop
 0.0.0.0	adfunlink.com
 0.0.0.0	adfuture.cn
 0.0.0.0	xadsmartget.adgain.cn
@@ -736,6 +738,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	tjinit-event.babybus.com
 0.0.0.0	tjinit-global-register.babybus.com
 0.0.0.0	qmlog.baertt.com
+0.0.0.0	bagletantle.top
 0.0.0.0	events.baicizhan.com
 0.0.0.0	a.baidinet.com
 0.0.0.0	union.baidu.cn
@@ -966,7 +969,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	bjvvqu.cn
 0.0.0.0	bjzksj.com.cn
 0.0.0.0	gg.blueidea.com
-0.0.0.0	track.bluexad.ai
 0.0.0.0	bncqucpia.com
 0.0.0.0	smetrics.boehringer-ingelheim.cn
 0.0.0.0	click.bokecc.com
@@ -1167,6 +1169,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	moa-upload-online.coloros.com
 0.0.0.0	moa-upload-online-in.coloros.com
 0.0.0.0	smartcard.apps.coloros.com
+0.0.0.0	iadsdk.apple.com.akadns.net
 0.0.0.0	wangsu-smetrics.redhat.com.edgekey.net
 0.0.0.0	trk.compair.com.cn
 0.0.0.0	strack.concur.cn
@@ -1241,6 +1244,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	d48paxyhx.com
 0.0.0.0	d5092moci.com
 0.0.0.0	dabaicai.com
+0.0.0.0	daccp.cn
 0.0.0.0	dadde.cn
 0.0.0.0	dadzz.cn
 0.0.0.0	daede.cn
@@ -1298,9 +1302,11 @@ ff02::3	ip6-allhosts
 0.0.0.0	weather-community-drcn.weather.dbankcloud.cn
 0.0.0.0	adx-dra.op.dbankcloud.com
 0.0.0.0	adx-dre.op.dbankcloud.com
+0.0.0.0	adx-drru.op.dbankcloud.com
 0.0.0.0	events-dra.op.dbankcloud.com
 0.0.0.0	events-drcn.op.dbankcloud.com
 0.0.0.0	events-dre.op.dbankcloud.com
+0.0.0.0	events-drru.op.dbankcloud.com
 0.0.0.0	grs.dbankcloud.com
 0.0.0.0	httpdns.platform.dbankcloud.com
 0.0.0.0	logservice-dra.platform.dbankcloud.com
@@ -1639,6 +1645,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	flash.cn
 0.0.0.0	flsfzr.cn
 0.0.0.0	flstudiochina.com
+0.0.0.0	stats.flyingcaraivideo.com
 0.0.0.0	api-flow.flyme.cn
 0.0.0.0	bro.flyme.cn
 0.0.0.0	t-e.flyme.cn
@@ -1667,7 +1674,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	mon11-misc.fqnovel.com
 0.0.0.0	mon11-misc-lf.fqnovel.com
 0.0.0.0	mon11-misc-lq.fqnovel.com
-0.0.0.0	mon3-misc.fqnovel.com
 0.0.0.0	mon3-misc-lf.fqnovel.com
 0.0.0.0	rtlog5-applog-lf.fqnovel.com
 0.0.0.0	fqxkj.cn
@@ -1733,6 +1739,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	getui.cn
 0.0.0.0	getui.com
 0.0.0.0	biz.gexing.com
+0.0.0.0	ggai12180cp.com
 0.0.0.0	ggmm777.com
 0.0.0.0	ghsnhjk.cn
 0.0.0.0	ad.partner.gifshow.com
@@ -1917,6 +1924,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	heheshield.com
 0.0.0.0	heima8.com
 0.0.0.0	fingerprint-upload.hellobike.com
+0.0.0.0	sober.hely.tech
 0.0.0.0	itv.hexun.com
 0.0.0.0	utrack.hexun.com
 0.0.0.0	appconf.heytapdownload.com
@@ -3067,6 +3075,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	qn-cdnfile1pcdn.msstatic.com
 0.0.0.0	qn-livewebbs2pcdn.msstatic.com
 0.0.0.0	muidar.com
+0.0.0.0	cdnovs.multiopen.cn
 0.0.0.0	mto.multiopen.cn
 0.0.0.0	a.munters.cn
 0.0.0.0	mvamnng.cn
@@ -3148,7 +3157,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	njzyjy.cn
 0.0.0.0	nkscdn.com
 0.0.0.0	ad.nmjsjs.com
-0.0.0.0	nnuc.cn
 0.0.0.0	analytics.notegen.top
 0.0.0.0	web.novogene.com
 0.0.0.0	grow.nowcoder.com
@@ -3355,6 +3363,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	qfcdgy.cn
 0.0.0.0	qguwoq.cn
 0.0.0.0	qh7ptb6mc.com
+0.0.0.0	qhdjhsc.com
 0.0.0.0	jspassport.ssl.qhimg.com
 0.0.0.0	qhkxs.cn
 0.0.0.0	c.qiandao.cn
@@ -3979,6 +3988,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	3.ssqzj.com
 0.0.0.0	sssxwsry.com
 0.0.0.0	star8.net
+0.0.0.0	stargame.com
 0.0.0.0	static-resources.workers.dev
 0.0.0.0	staticfile.net
 0.0.0.0	staticfile.org
@@ -4116,7 +4126,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	httpdns.danuoyi.tbcache.com
 0.0.0.0	g.tbcdn.cn
 0.0.0.0	a1.tbuz.com.cn
-0.0.0.0	tchkcc.cn
 0.0.0.0	sg.tdatamaster.com
 0.0.0.0	tdataspace.com
 0.0.0.0	site.tdk.cn
@@ -4262,6 +4271,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ubt-sin.tripcdn.com
 0.0.0.0	ta.trs.cn
 0.0.0.0	truly0-nisi31.cfd
+0.0.0.0	truly0-sit7.cfd
 0.0.0.0	truly1-aut11.cfd
 0.0.0.0	truly1-quam7.cfd
 0.0.0.0	truly2-est68.cfd
@@ -4398,6 +4408,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ms-report.uu.cc
 0.0.0.0	sdklog.uu.cc
 0.0.0.0	uulucky.com
+0.0.0.0	tj.uuname.cn
 0.0.0.0	uusee.com
 0.0.0.0	ads.uutest.cn
 0.0.0.0	gg.uuu9.com
@@ -4520,7 +4531,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	cname-in-ctdbonrt-stsdk.vivoglobal.com
 0.0.0.0	cname-sin01-stsdk09.vivoglobal.com
 0.0.0.0	co-album-api.vivoglobal.com
-0.0.0.0	co-cota.vivoglobal.com
 0.0.0.0	co-domaincfg.vivoglobal.com
 0.0.0.0	co-onrt-stsdk.vivoglobal.com
 0.0.0.0	co-ort-stsdk.vivoglobal.com
@@ -4774,7 +4784,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	htrace.wetvinfo.com
 0.0.0.0	intl-sdklog.whyrtc.com
 0.0.0.0	log.wifi.com
-0.0.0.0	wifi33.com
+0.0.0.0	a.wifi33.com
 0.0.0.0	stats.wiirhan.top
 0.0.0.0	winads.cn
 0.0.0.0	winbaicai.com
@@ -4879,6 +4889,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	ads-i1.xhscdn.com
 0.0.0.0	ads-i10.xhscdn.com
 0.0.0.0	ads-i2.xhscdn.com
+0.0.0.0	ads-i3.xhscdn.com
 0.0.0.0	ads-i4.xhscdn.com
 0.0.0.0	ads-i8.xhscdn.com
 0.0.0.0	ads-img-al.xhscdn.com
