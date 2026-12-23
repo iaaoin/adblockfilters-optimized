@@ -3,9 +3,9 @@
 # Description: 适用于 hosts 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 # Homepage: https://github.com/217heidai/adblockfilters
 # Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockhostslite.txt
-# Version: 20261223115800
-# Last modified: 2026/12/23 11:58:00
-# Blocked domains: 5671
+# Version: 20261223232038
+# Last modified: 2026/12/23 23:20:38
+# Blocked domains: 5659
 #
 127.0.0.1	localhost
 127.0.0.1	localhost.localdomain
@@ -540,7 +540,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	metrics.airasia.com
 0.0.0.0	smetrics.airasia.com
 0.0.0.0	t.airasia.com
-0.0.0.0	airmb.com
 0.0.0.0	bws.airwallex.com
 0.0.0.0	domain.aishengji.com
 0.0.0.0	aisnj.cn
@@ -567,7 +566,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	jpay.aliapp.com
 0.0.0.0	cdn.ynuf.aliapp.org
 0.0.0.0	umdc.aliapp.org
-0.0.0.0	us.ynuf.aliapp.org
 0.0.0.0	abtest.alibaba.com
 0.0.0.0	adashx.ut.alibaba.com
 0.0.0.0	aplus.alibaba.com
@@ -1264,6 +1262,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	iadsdk.apple.com.akadns.net
 0.0.0.0	wangsu-smetrics.redhat.com.edgekey.net
 0.0.0.0	m.comberry.cn
+0.0.0.0	gtm-server.combicomimpex-market.workers.dev
 0.0.0.0	trk.compair.com.cn
 0.0.0.0	strack.concur.cn
 0.0.0.0	track.concur.cn
@@ -1494,9 +1493,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	dncvj.cn
 0.0.0.0	sp.dnqc.com
 0.0.0.0	vhs.wwstat.com.eo.dnse0.com
-0.0.0.0	collect-ca.moomoobull.com.eo.dnse2.com
-0.0.0.0	collect-my.moomoobull.com.eo.dnse2.com
-0.0.0.0	collect-sg.moomoobull.com.eo.dnse2.com
 0.0.0.0	collect.moomoobull.com.eo.dnse2.com
 0.0.0.0	posthog.casinoplus.top.eo.dnse3.com
 0.0.0.0	7zip.top.pages.dnsoe4.com
@@ -2167,7 +2163,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	logservice-dra.platform.hicloud.com
 0.0.0.0	logservice-dre.platform.hicloud.com
 0.0.0.0	logservice1.hicloud.com
-0.0.0.0	sdkserver-dra.op.hicloud.com
 0.0.0.0	apm-ap.yun.hihonor.com
 0.0.0.0	apm-eu.yun.hihonor.com
 0.0.0.0	apm-ru.yun.hihonor.com
@@ -2318,8 +2313,10 @@ ff02::3	ip6-allhosts
 0.0.0.0	hwa.his.huawei.com
 0.0.0.0	nebula-collector.huawei.com
 0.0.0.0	httpdns.huaweicloud.com
+0.0.0.0	uba.huaweicloud.com
 0.0.0.0	inner-hw.huazirc.com
 0.0.0.0	hubcloud.com.cn
+0.0.0.0	download2.huduntech.com
 0.0.0.0	umami.huexef.cn
 0.0.0.0	huishenghuiying.com.cn
 0.0.0.0	track.hujiang.com
@@ -2406,7 +2403,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	igexin.com
 0.0.0.0	ihclam.cn
 0.0.0.0	appadapi.ihuman.com
-0.0.0.0	umami.ihuyi.com
 0.0.0.0	iimedia.cn
 0.0.0.0	ijinshan.com
 0.0.0.0	daima.ijq.tv
@@ -2439,6 +2435,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	link.infineon.cn
 0.0.0.0	trk.ingersollrandproducts.cn
 0.0.0.0	umami.ikxin.com.a1.initdd.com
+0.0.0.0	trk-esa-ob-sgp-gs-trickcal.bilibiligame.net.a1.initxa.com
 0.0.0.0	apidns.kwd.inkuai.com
 0.0.0.0	httpdns.kwd.inkuai.com
 0.0.0.0	yoda.kwd.inkuai.com
@@ -2826,7 +2823,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	laiqukeji.com
 0.0.0.0	lop.lamimi.cn
 0.0.0.0	lamtinchina.com
-0.0.0.0	lanfw.com
 0.0.0.0	brc.languageclass.cc
 0.0.0.0	zq.lansedir.com
 0.0.0.0	laomaotao.net
@@ -3083,7 +3079,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	ca.tv.global.mi.com
 0.0.0.0	ch.tv.global.mi.com
 0.0.0.0	cl.tv.global.mi.com
-0.0.0.0	cr.tv.global.mi.com
 0.0.0.0	d.g.mi.com
 0.0.0.0	de.tv.global.mi.com
 0.0.0.0	eg.tv.global.mi.com
@@ -3115,7 +3110,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	tr.tv.global.mi.com
 0.0.0.0	ua.tv.global.mi.com
 0.0.0.0	us.tv.global.mi.com
-0.0.0.0	video.kts.g.mi.com
 0.0.0.0	vn.tv.global.mi.com
 0.0.0.0	za.tv.global.mi.com
 0.0.0.0	miam4.cn
@@ -3247,7 +3241,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	cdn.moji002.com
 0.0.0.0	cdn2.moji002.com
 0.0.0.0	m.moomoo.com
-0.0.0.0	ad.moonton.cn
 0.0.0.0	moquanad.com
 0.0.0.0	ads.morefreegame.com
 0.0.0.0	motuopj.cn
@@ -3511,7 +3504,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	dluat.pokerbros.net
 0.0.0.0	i.pokerbros.net
 0.0.0.0	polyfill-js.cn
-0.0.0.0	stats-cdn.polyspeak.ai
 0.0.0.0	i.popincdn.com
 0.0.0.0	fp-it-acc.portal101.cn
 0.0.0.0	webtrack.pospal.cn
@@ -4109,7 +4101,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	bds.snssdk.com
 0.0.0.0	extlog.snssdk.com
 0.0.0.0	gecko.snssdk.com
-0.0.0.0	i.snssdk.com
 0.0.0.0	ib.snssdk.com
 0.0.0.0	jsb.snssdk.com
 0.0.0.0	log.snssdk.com
@@ -4123,7 +4114,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	open.snssdk.com
 0.0.0.0	pangolin.snssdk.com
 0.0.0.0	pc-mon.snssdk.com
-0.0.0.0	sdfp.snssdk.com
 0.0.0.0	stream.snssdk.com
 0.0.0.0	tbm.snssdk.com
 0.0.0.0	tnc3-aliec2.snssdk.com
@@ -4289,7 +4279,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	adashx4yt.m.taobao.com
 0.0.0.0	adashxgc.ut.taobao.com
 0.0.0.0	ae-alimelog.taobao.com
-0.0.0.0	agoodm.m.taobao.com
 0.0.0.0	ai.taobao.com
 0.0.0.0	ai.m.taobao.com
 0.0.0.0	alimelog.taobao.com
@@ -4311,7 +4300,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	hybrid.miniapp.taobao.com
 0.0.0.0	m-adash.m.taobao.com
 0.0.0.0	m.simba.taobao.com
-0.0.0.0	mclick.simba.taobao.com
 0.0.0.0	nbsdk-baichuan.taobao.com
 0.0.0.0	openjmacs.m.taobao.com
 0.0.0.0	pcookie.taobao.com
@@ -4529,6 +4517,7 @@ ff02::3	ip6-allhosts
 0.0.0.0	go.tuev.cn
 0.0.0.0	tuhzjrr.cn
 0.0.0.0	tuia.cn
+0.0.0.0	tulaoshi.com
 0.0.0.0	lm1.tuliu.com
 0.0.0.0	tumeite.cn
 0.0.0.0	analy.tuniu.cn
@@ -5396,7 +5385,6 @@ ff02::3	ip6-allhosts
 0.0.0.0	yiwk.com
 0.0.0.0	wr.yiyouliao.com
 0.0.0.0	js.yjbys.com
-0.0.0.0	qpb1.sohu.com.cname209.yjs-cdn.com
 0.0.0.0	l.ykimg.com
 0.0.0.0	yklfg.cn
 0.0.0.0	ykotyeo.cn
