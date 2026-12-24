@@ -3,8 +3,8 @@
 ! Description: 适用于 AdGuard 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockfilters.txt
-! Version: 20261224045850
-! Last modified: 2026/12/24 04:58:50
+! Version: 20261224120113
+! Last modified: 2026/12/24 12:01:13
 ! Blocked Filters: 104550
 !
 ###AC_ad
@@ -17580,6 +17580,7 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 /analytics/click?
 /analytics/collect?
 /analytics/comscore.js
+/analytics/data-collector.
 /analytics/dist/analytics.min.js
 /analytics/embed/*
 /analytics/event$domain=~app.diagrams.net
@@ -35036,6 +35037,7 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 @@||webzjac.reg.*.com^$stealth=referrer,domain=passport.youdao.com
 @@||webzjcaptcha.reg.*.com/api/$stealth=referrer,domain=passport.youdao.com
 @@||weeab*.xyz^$stealth=referrer|ip,domain=japaneseasmr.com
+@@||wegame.com.cn/helper/$generichide
 @@||wehellas.gr^$generichide
 @@||weibo.com/api/weipan/getAds
 @@||weibo.com/share/share.php$generichide
@@ -38732,6 +38734,8 @@ avforums.com##.adHeader
 avforums.com##.m2n-ads-slot
 avforums.com##.m2n-unit
 avforums.com#$#.pub_300x250.pub_300x250m.pub_728x90.text-ad.textAd.text_ad.text_ads.text-ads.text-ad-links { display: block!important; }
+avgle.com###avyc
+avgle.com###nft
 aviability.com##.a180
 aviacionline.com,mycitymag.com##a[href][target="_blank"].gofollow > img
 aviatica.rs##.fusion-imageframe > a[href][target="_blank"] > img
@@ -70295,8 +70299,6 @@ pornrabbit.com##.txt-a-onpage
 pornrabbit.com##.wrap-spots
 pornrabbit.com,hentai2w.com,stileproject.com,dirtyshack.com,italianoxxx.com,handjobhub.com,pornwatchers.com,freepornhq.xxx,pornclipsxxx.com##div[data-mb="advert-height"]
 pornrabbit.com,pornwatchers.com##.fluid_nonLinear_bottom
-pornrewind.com##.header-menu > .container > ul > li > a[href="https://www.theporndude.com"]
-pornrewind.com##.thumbs-list > div[class="th "][data-item-id] ~ div[class="th "]:not([data-item-id])
 porns.land##.brazzersR
 pornsack.com##.footer-community-button--theporndude
 pornsack.com##.watch-ad-links
@@ -70569,8 +70571,6 @@ powerleagueprodigy.com#@#ins.adsbygoogle[data-ad-slot]
 poweroutage.us##.cta-inline
 powerpyx.com##.code-block-14
 powiatowa.info#?#.jm-title-wrap > .jm-title:contains(/^REKLAMA$/)
-powvideo.net###keepFloatin
-powvideo.net##iframe[src^="//wontent.powvideo.net/apw.hh"]
 powvideo.net,streamplay.to,uxstyle.com###overlay
 powwideo.*,povvldeo.*,pouvideo.*,povwideo.*,powv1deo.*#%#//scriptlet("prevent-window-open")
 powwideo.*,powcloud.*,powstream.*,povvldeo.*,steampiay.cc,pouvideo.cc###oly
@@ -73529,7 +73529,6 @@ scoopwhoop.com###da-top
 scoopwhoop.com##.artad
 scoopwhoop.com##.google-ads-outer
 scoredle.com##.aHeader
-scores24.live#?#.__ProfileFeed > div > div.__CommonPane:has(> div > div > div[style="position:relative;"] > a[target="_blank"])
 scoresports786.com#%#//scriptlet('abort-on-property-read', 'newTab')
 scoresports786.com#%#//scriptlet('abort-on-property-write', 'xorEncryptDecrypt')
 scotchwhisky.com##.adcore
@@ -78582,6 +78581,8 @@ thecambabes.com##.head_ifr
 thecambabes.com##.navigation > ul.primary > li > a:not([href*="thecambabes.com/"])
 thecambabes.com#?#.main-content > div.content:has(> div.box > iframe[src*="sexedchat.com/"])
 thecambabes.com,celebsroulette.com,heroero.com,thebestshemalevideos.com##.block-video > .table > .opt
+thecanadianpressnews.ca#?#.tnt-content-width-container.emphasis-h3:contains(Sponsored Content)
+thecanadianpressnews.ca#?#.tnt-content-width-container.emphasis-h3:has-text(Sponsored Content)
 thecanary.co###canaryInTextAd1
 thecanary.co##.in-content-ad
 thecatcity.com##.article-page__ad-block
@@ -92312,6 +92313,7 @@ zzzyk.com###Tinfo
 ||easysol.net^$third-party
 ||easytechguides.com/b/
 ||easyview.eu/sw.js
+||eatcells.com/land/$popup
 ||eatwell101.com/wp-content/themes/*/custom/ads/
 ||eazydata.io^$third-party
 ||ebay.com/4xvLYt8n2y2Icbf2jCP_k_JP/
@@ -96483,6 +96485,7 @@ zzzyk.com###Tinfo
 ||logmatic.io^$third-party
 ||logofa.st/js/script.js
 ||logoquan.com/upload/prd/
+||logr-in.com^$third-party
 ||logreport-global-dual.cool*cloud.com^
 ||logrocket.com^$third-party
 ||logs*.smithsonian.museum^
@@ -96922,6 +96925,7 @@ zzzyk.com###Tinfo
 ||mcssl.com^*/track.ashx?
 ||mcurrentlysea.info^$popup
 ||mddcloud.*/oweApi/ad/
+||mdmexclusives.com^$popup
 ||mdsglvod-a.akamaihd.net/vod/2.0/progressive/*/x.mp4$redirect=noopmp4-1s,domain=ttv.pl
 ||mdstats.fr^$third-party
 ||mdstrm.com/js/lib/streammetrics.js
@@ -99072,9 +99076,6 @@ zzzyk.com###Tinfo
 ||poweredbyeden.com/widget/tracker/
 ||powforums.com/js/hta.php
 ||powvibeo.*/ben/$subdocument,~third-party
-||powvideo.net/bon/exonat.html
-||powvideo.net/bun/$important
-||powvideo.net/js/pu*/pu*.min.js?v=
 ||poxiao.com/template/default/images/12345.js
 ||ppcdn.it/iol/tracklib.3.js
 ||ppcnt.*/go.php?id=$popup
@@ -100164,8 +100165,6 @@ zzzyk.com###Tinfo
 ||scoot.co.uk/delivery.php
 ||scoreland.*/tranny.jpg
 ||scoreland.com/banner/
-||scores24.live/o/offers?
-||scores24.live/tvsv/offers?
 ||scoresinplay.com/366bwinad.html
 ||scoresinplay.com/366unibet.html
 ||screen13.com/publishers/
@@ -101217,6 +101216,7 @@ zzzyk.com###Tinfo
 ||static.republika.co.id/js/tracker.js
 ||static.rolex.com/clocks/$third-party
 ||static.shopmy.us/Affiliates/sms_aff_clicktrack.js
+||static.slatecdn.net/mixpanel/
 ||static.sportsbar.pw/scripts.js
 ||static.stands4.com/app_common/ads/prebid-lyr.js
 ||static.tellerium.com/close-icon.png
