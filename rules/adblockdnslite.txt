@@ -3,9 +3,9 @@
 ! Description: 适用于 AdGuard、AdGuardHome 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdnslite.txt
-! Version: 20261225114846
-! Last modified: 2026/12/25 11:48:46
-! Blocked domains: 5639
+! Version: 20261225232038
+! Last modified: 2026/12/25 23:20:38
+! Blocked domains: 5660
 ! unBlocked domains: 14
 !
 ||kwflvcdn.000dn.com^
@@ -147,7 +147,6 @@
 ||bdcode.2345.com^
 ||ggcode.2345.com^
 ||25662zubo23739.com^
-||258zw.com^
 ||25t9uxgnx.com^
 ||2607.cn^
 ||26zsd.cn^
@@ -184,11 +183,11 @@
 ||msch.f.360.cn^
 ||msoftdl.360.cn^
 ||mvconf.f.360.cn^
+||openbox.mobilem.360.cn^
 ||papi.look.360.cn^
 ||pscan.f.360.cn^
 ||pub.se.360.cn^
 ||qurl.f.360.cn^
-||s.360.cn^
 ||s.f.360.cn^
 ||soft.data.weather.360.cn^
 ||softdl4.360.cn^
@@ -322,6 +321,7 @@
 ||5hffr1p22j.com^
 ||5ipifco2tf.com^
 ||adjb.5nd.com^
+||5pub.com^
 ||shrek.6.cn^
 ||simba.6.cn^
 ||union.6.cn^
@@ -460,6 +460,7 @@
 ||ads234.com^
 ||ads360.cn^
 ||adsage.cn^
+||adsaide.cn^
 ||adsame.com^
 ||adseye.com^
 ||logrcv.adseyeservice.com^
@@ -549,6 +550,11 @@
 ||akydw.com^
 ||tracker-prd.aldi.com.cn^
 ||smetrics.alfalaval.cn^
+||ali-vg-track.algogear.com^
+||alisg-agg-track.algogear.com^
+||fk-track.algogear.com^
+||gcpnl-track.algogear.com^
+||vg-track.algogear.com^
 ||dsp.ali213.net^
 ||jpay.aliapp.com^
 ||cdn.ynuf.aliapp.org^
@@ -789,7 +795,6 @@
 ||tjinit-event.babybus.com^
 ||tjinit-global-register.babybus.com^
 ||qmlog.baertt.com^
-||bagletantle.top^
 ||advertise.baicizhan.com^
 ||events.baicizhan.com^
 ||a.baidinet.com^
@@ -1031,6 +1036,7 @@
 ||bjzksj.com.cn^
 ||bjzm365.com^
 ||bkujqma.cn^
+||data.2ask.blue.com.hk^
 ||gg.blueidea.com^
 ||fpbbdx2.bmcx.com^
 ||bncqucpia.com^
@@ -1207,7 +1213,6 @@
 ||log-h5.cmpassport.com^
 ||log1.cmpassport.com^
 ||log2.cmpassport.com^
-||senlog.cmpassport.com^
 ||cmpxaup.cn^
 ||ggc.cmvideo.cn^
 ||ggx.cmvideo.cn^
@@ -1343,7 +1348,6 @@
 ||dao-as.top^
 ||daoyoudao.com^
 ||daraz.com^
-||net.daraz.lk^
 ||net.daraz.pk^
 ||sgtm.darryring.com^
 ||console.data4.net^
@@ -1458,6 +1462,7 @@
 ||diannaodian.com^
 ||catfront.dianping.com^
 ||dianru.com^
+||ads.didiglobal.com^
 ||omgup.didiglobal.com^
 ||digibizhub.com^
 ||digital-control.com.cn^
@@ -1515,6 +1520,8 @@
 ||doumob.com^
 ||wan.douyu.com^
 ||bjfesdk.douyucdn.cn^
+||dotcounter.douyucdn.cn^
+||dotserver.douyucdn.cn^
 ||dyp2p-ali.douyucdn.cn^
 ||dyp2p-hw.douyucdn.cn^
 ||p2pchunk-hw.douyucdn.cn^
@@ -1610,7 +1617,6 @@
 ||logical-azure-prshdbmj.edgeone.dev^
 ||omo231-dpec6u22tol4.edgeone.dev^
 ||outlookdformocummentorder-dpd1m72zp826.edgeone.dev^
-||portalportalportalportalportal.edgeone.dev^
 ||profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev^
 ||rdghjhktgn-dprbztzfr2ic.edgeone.dev^
 ||suldan-dpgdx8ln8j5x.edgeone.dev^
@@ -1923,6 +1929,7 @@
 ||ad.gmw.cn^
 ||channel-analysis-js.gmw.cn^
 ||i1.go2yd.com^
+||si1.go2yd.com^
 ||godloveme.cn^
 ||goforandroid.com^
 ||gojunkclean.cn^
@@ -2021,6 +2028,7 @@
 ||s1.hanlinzhijia.com^
 ||as1.m.hao123.com^
 ||mini.hao123.com^
+||api.haobird.site^
 ||2.haoxue360.com^
 ||log.dc.cn.happyelements.com^
 ||hapying.com^
@@ -2093,7 +2101,6 @@
 ||epoch-id.cdo.heytapmobi.com^
 ||httpdns.ocloud.heytapmobi.com^
 ||i-sg01a.ocloud.heytapmobi.com^
-||iot-earbuds-cn.heytapmobi.com^
 ||mdp-usertrace-cn.heytapmobi.com^
 ||obus-cn.dc.heytapmobi.com^
 ||obus-conf-cn.heytapmobi.com^
@@ -2250,6 +2257,7 @@
 ||abtest-api-data-sg.hoyoverse.com^
 ||ad-log-upload-os.hoyoverse.com^
 ||apm-log-upload-os.hoyoverse.com^
+||bh3-sdk-os-static.hoyoverse.com^
 ||devlog-upload-os.hoyoverse.com^
 ||hkrpg-log-upload-os.hoyoverse.com^
 ||log-upload-os.hoyoverse.com^
@@ -2262,6 +2270,7 @@
 ||hpplay.cn^
 ||cdn.hpplay.com.cn^
 ||h5.hpplay.com.cn^
+||leboapi.hpplay.com.cn^
 ||hqcqz2.cn^
 ||supertest.hqsmartcloud.com^
 ||support.hqts.com^
@@ -2894,6 +2903,7 @@
 ||static.app.m.letv.com^
 ||i0.letvimg.com^
 ||i3.letvimg.com^
+||posthog.levacp.com^
 ||lfjtiuy.cn^
 ||lgygy.cn^
 ||lhgwcvw.cn^
@@ -3167,8 +3177,10 @@
 ||cse.avlyun.sec.miui.com^
 ||data.sec.miui.com^
 ||data.sec.intl.miui.com^
+||feedback.miui.com^
 ||flash.sec.miui.com^
 ||flash.sec.intl.miui.com^
+||gamebox.sec.miui.com^
 ||geofence.sys.miui.com^
 ||gtglobal.intl.miui.com^
 ||httpdns.browser.miui.com^
@@ -3239,6 +3251,7 @@
 ||mto.multiopen.cn^
 ||a.munters.cn^
 ||mvamnng.cn^
+||my-hr.cn^
 ||apiyd.my91app.com^
 ||mya2pg8cdg.com^
 ||sqdd.myapp.com^
@@ -3399,6 +3412,7 @@
 ||orcaslicer.cn^
 ||visit.oschina.net^
 ||ad.otomedream.com^
+||oupeng.com^
 ||ad.ourgame.com^
 ||ourl.cn^
 ||ad.ourplay.com.cn^
@@ -3414,6 +3428,7 @@
 ||p0yixb3wfv.com^
 ||p2cdn.com^
 ||p74ugyuur.com^
+||paddlewaver.com^
 ||pagechoice.com^
 ||pagechoice.net^
 ||paime.com^
@@ -3489,6 +3504,7 @@
 ||de.as.pptv.com^
 ||jp.as.pptv.com^
 ||pp2.pptv.com^
+||pub.aplus.pptv.com^
 ||pqjprom.cn^
 ||notify.pray.com^
 ||prdohgp.cn^
@@ -3562,6 +3578,7 @@
 ||log.qiniuapi.com^
 ||kbae.qiqqh.cn^
 ||qishui-douyln.com.cn^
+||qishui-vip.com.cn^
 ||qishui.bj.cn^
 ||stats.qiumibao.com^
 ||webstat.qiumibao.com^
@@ -3604,7 +3621,6 @@
 ||analy.qq.com^
 ||analytics.map.qq.com^
 ||api.youtu.qq.com^
-||apikey.map.qq.com^
 ||appcfg.v.qq.com^
 ||applog.reader.qq.com^
 ||appsupport.qq.com^
@@ -3827,6 +3843,7 @@
 ||rdbousn.cn^
 ||reachmax.cn^
 ||in-ilockcardf.realme.com^
+||iot-cn-logser.realme.com^
 ||iot-eu-logser.realme.com^
 ||iot-in-logser.realme.com^
 ||iot-logser.realme.com^
@@ -3943,6 +3960,7 @@
 ||hm.e.shifen.com^
 ||httpdns.n.shifen.com^
 ||jpaasne.e.shifen.com^
+||mobads-logs.e.shifen.com^
 ||shihuo-new.log.shihuocdn.cn^
 ||shihuo.log.shihuocdn.cn^
 ||statichf.shihuocdn.cn^
@@ -4030,6 +4048,7 @@
 ||analytics.skywt.cn^
 ||fpa-events.slate.com^
 ||track.slideshare.net^
+||sm-tc.cn^
 ||c.sm.cn^
 ||hc-ssp.sm.cn^
 ||huichuan.sm.cn^
@@ -4267,6 +4286,7 @@
 ||hybrid.miniapp.taobao.com^
 ||m-adash.m.taobao.com^
 ||m.simba.taobao.com^
+||mclick.simba.taobao.com^
 ||nbsdk-baichuan.taobao.com^
 ||openjmacs.m.taobao.com^
 ||pcookie.taobao.com^
@@ -4303,6 +4323,7 @@
 ||all.cnzz.com.danuoyi.tbcache.com^
 ||httpdns.danuoyi.tbcache.com^
 ||g.tbcdn.cn^
+||a1.tbuz.com.cn^
 ||tchkcc.cn^
 ||sg.tdatamaster.com^
 ||tdataspace.com^
@@ -4311,7 +4332,6 @@
 ||tdlop7tsme.com^
 ||log.tec73.com^
 ||tongji.techweb.com.cn^
-||lpbhnv.telemundolasvegas.com^
 ||data.tempersyi.com^
 ||inland-sdklog.trtc.tencent-cloud.com^
 ||apd-pcdnvodstat.teg.tencent-cloud.net^
@@ -4401,6 +4421,7 @@
 ||tnjvz.cn^
 ||pxx.tnklrs.cn^
 ||hbv.tobeacon.cn^
+||tobidad.com^
 ||abtest.todesk.com^
 ||st.todesk.com^
 ||todesk-log-upload.todesk.com^
@@ -5103,8 +5124,6 @@
 ||ads-img-bak.xhscdn.com^
 ||ads-img-qc.xhscdn.com^
 ||ads-leona-s1.xhscdn.com^
-||ads-splash-i1.xhscdn.com^
-||ads-splash-i2.xhscdn.com^
 ||ads-splash-v1.xhscdn.com^
 ||ads-splash-v2.xhscdn.com^
 ||ads-v1.xhscdn.com^
@@ -5280,7 +5299,9 @@
 ||advertpay-vip-ssl.xunlei.com^
 ||advertpay.vip.xunlei.com^
 ||analytics-union.xunlei.com^
+||dm.xiazaibao.xunlei.com^
 ||kkpgv2.xunlei.com^
+||material.xl7.xunlei.com^
 ||soa-vip-ssl.xunlei.com^
 ||stat.download.xunlei.com^
 ||upgrade.xl9.xunlei.com^
@@ -5354,6 +5375,7 @@
 ||yiwk.com^
 ||wr.yiyouliao.com^
 ||js.yjbys.com^
+||qpb1.sohu.com.cname209.yjs-cdn.com^
 ||l.ykimg.com^
 ||yklfg.cn^
 ||ykotyeo.cn^
@@ -5577,11 +5599,10 @@
 ||os-mon.zijieapi.com^
 ||pc-mon.zijieapi.com^
 ||polaris.zijieapi.com^
+||polaris3-normal-gl2.zijieapi.com^
 ||polaris3-normal-hl.zijieapi.com^
 ||polaris3-normal-lf.zijieapi.com^
 ||polaris3-normal-lq.zijieapi.com^
-||polaris3-normal-xh.zijieapi.com^
-||polaris3-normal-zb.zijieapi.com^
 ||polaris5-normal-gl2.zijieapi.com^
 ||polaris5-normal-hl.zijieapi.com^
 ||polaris5-normal-lf.zijieapi.com^
