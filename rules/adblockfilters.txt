@@ -3,9 +3,9 @@
 ! Description: 适用于 AdGuard 的去广告合并规则，每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。
 ! Homepage: https://github.com/217heidai/adblockfilters
 ! Source: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockfilters.txt
-! Version: 20261229021911
-! Last modified: 2026/12/29 02:19:11
-! Blocked Filters: 107758
+! Version: 20261229131431
+! Last modified: 2026/12/29 13:14:31
+! Blocked Filters: 107766
 !
 ###AC_ad
 ###AD_160
@@ -23379,7 +23379,7 @@ $~third-party,xmlhttprequest,script,redirect-rule=nooptext,domain=zertalious.xyz
 4allprograms.me##div[id][class^="popup"][class$="wrap"][style^="opacity"]
 4c.cn##div[id^="mid_ad"]
 4c.cn##div[id^="top_ad"]
-4cc.com.au,arenaev.com,baltic-course.com,domusweb.it,futbol24.com,gatewaynews.co.za,gsmarena.com,gulfnews.com,idealista.com,jetphotos.com,karger.com,maritimejobs.com,newagebd.net,prohaircut.com,railcolornews.com,titter.com,zbani.com##.adv
+4cc.com.au,arenaev.com,baltic-course.com,domusweb.it,futbol24.com,gatewaynews.co.za,gsmarena.com,gulfnews.com,idealista.com,jetphotos.com,karger.com,maritimejobs.com,newagebd.net,prohaircut.com,railcolornews.com,titter.com,zbani.com,zerohedge.com##.adv
 4chan.org###bd > div[style="text-align:center;margin: 10px 0"]
 4chan.org##.danbo-slot
 4chan.org,4channel.org##.danbo-slot
@@ -49969,6 +49969,9 @@ fap-nation.org##div[data-natio-trackid]:has(> center > a[rel])
 fap-nation.org##ul[id^="menu-td-demo-header-"] > li > a[target="_blank"]
 fap16.net##.adsplx300
 fap18.net,fuck55.net,tube.bz##.bb_desktop
+fapadise.com##.fd-ad
+fapadise.com##a[href="/r/sex-cams/"]
+fapadise.com,thedailystar.net,topsitecam.com,imgpv.com,nhentai.to,hentaihaven.xxx,jerkmotion.com,vpsmetrics.com,videosdemadurasx.com,an1.com,getsetclean.in,sexgames.cc##a[rel~="sponsored"]
 fapality.com##.columns.large-3 > .simple:not(.video_view):not(.list_comments)
 fapality.com##.fluid-b
 fapality.com##.fluid_html_on_pause.fluid-b-container
@@ -64420,6 +64423,8 @@ migranturus.com##.migra-adlabel
 migranturus.com#?#.entry-content div.migra-adlabel:upward(1)
 miiiiixdrop.net#%#//scriptlet('remove-node-text', 'script', 'dtnoppu')
 miiixdrop.net,miiixdrop.com,miixdrop.net,5play.app,streamup.ws,vinovo.to,englismovies.pro#%#//scriptlet('abort-current-inline-script', 'document.addEventListener', 'window.open')
+mikanani.me###an-list + div[style="margin-top: 10px; margin-bottom: -10px;"]
+mikanani.me##.yz-home__ad
 mikanani.me##a[href][onclick*="'ad'"] > img[src^="/images/Masha/"]
 mikrometoxos.gr##a[href*="utm_source=banner&utm_medium=mikrometoxos.gr&utm_campaign=banner"] > img
 mikrometoxos.gr##img[src*="/BANNER_"][src*="_970x250."]
@@ -71638,8 +71643,6 @@ pornrabbit.com##.txt-a-onpage
 pornrabbit.com##.wrap-spots
 pornrabbit.com,hentai2w.com,stileproject.com,dirtyshack.com,italianoxxx.com,handjobhub.com,pornwatchers.com,freepornhq.xxx,pornclipsxxx.com##div[data-mb="advert-height"]
 pornrabbit.com,pornwatchers.com##.fluid_nonLinear_bottom
-pornrewind.com##.header-menu > .container > ul > li > a[href="https://www.theporndude.com"]
-pornrewind.com##.thumbs-list > div[class="th "][data-item-id] ~ div[class="th "]:not([data-item-id])
 porns.land##.brazzersR
 pornsack.com##.footer-community-button--theporndude
 pornsack.com##.watch-ad-links
@@ -71914,6 +71917,8 @@ powerleagueprodigy.com#@#ins.adsbygoogle[data-ad-slot]
 poweroutage.us##.cta-inline
 powerpyx.com##.code-block-14
 powiatowa.info#?#.jm-title-wrap > .jm-title:contains(/^REKLAMA$/)
+powvideo.net###keepFloatin
+powvideo.net##iframe[src^="//wontent.powvideo.net/apw.hh"]
 powvideo.net,streamplay.to,uxstyle.com###overlay
 powwideo.*,povvldeo.*,pouvideo.*,povwideo.*,powv1deo.*#%#//scriptlet("prevent-window-open")
 powwideo.*,powcloud.*,powstream.*,povvldeo.*,steampiay.cc,pouvideo.cc###oly
@@ -74161,11 +74166,11 @@ rophim.*##.modal-backdrop
 rophim.*##.sspp-area
 rophim.*##.sspp-modal
 rophim.*##.swiper-slide:has(> .sspp-area)
-rophim.me##.modal-backdrop
-rophim.me##.sspp-area
-rophim.me##.sspp-modal
 rophim1.vip##a[href="https://colatv99.live"]
 rophim1.vip#%#//scriptlet('prevent-element-src-loading', 'script', '/amazon-adsystem|facebook|taboola|googlesyndication|ads-twitter/')
+rophim10.tv###ad-poster
+rophim10.tv##.adserver
+rophim10.tv##.sspp-area
 rosefile.net#%#//scriptlet("prevent-window-open")
 roseindia.net##.col-md-4
 roseindia.net##.tutorialsstaticdata
@@ -74892,7 +74897,6 @@ scoopwhoop.com###da-top
 scoopwhoop.com##.artad
 scoopwhoop.com##.google-ads-outer
 scoredle.com##.aHeader
-scores24.live#?#.__ProfileFeed > div > div.__CommonPane:has(> div > div > div[style="position:relative;"] > a[target="_blank"])
 scoresports786.com#%#//scriptlet('abort-on-property-read', 'newTab')
 scoresports786.com#%#//scriptlet('abort-on-property-write', 'xorEncryptDecrypt')
 scotchwhisky.com##.adcore
@@ -80094,7 +80098,6 @@ thedailystar.net##.top-leaderboard
 thedailystar.net##a[href="https://myprime.com.bd/"]
 thedailystar.net##a[href^="http://pusti.com.bd/"]
 thedailystar.net##a[href^="https://waltonbd.com/"]
-thedailystar.net,topsitecam.com,imgpv.com,nhentai.to,hentaihaven.xxx,jerkmotion.com,vpsmetrics.com,videosdemadurasx.com,an1.com,getsetclean.in,sexgames.cc##a[rel~="sponsored"]
 thedailywtf.com#?#.article-body > div:contains([Advertisement])
 thedailywtf.com#?#.article-body > div:has-text([Advertisement])
 thedailywtf.com#?#.article-body > p ~ div:contains(Advertisement)
@@ -88399,6 +88402,7 @@ zero.pl#$##__nuxt > .top-fix:has(> .ad-slot-wrapper) ~ * div:is(.home-hero, .ree
 zerochan.net##[style$="min-height: 300px !important; "]
 zerogpt.net##.AdsenseAd
 zerohedge.com###in-content-video
+zerohedge.com###store-promo
 zerohedge.com##.bottom-banner-container
 zerohedge.com##.contributor-teasers > .view-content > .carousel-placement
 zerohedge.com##.leaderboard-container:has(> #leaderboard:only-child:empty)
@@ -88409,6 +88413,8 @@ zerohedge.com##.main-content .native
 zerohedge.com##.native
 zerohedge.com##.placement-header-container
 zerohedge.com##.rectangle-large
+zerohedge.com##.zh-sticky-leaderboard-bar
+zerohedge.com##.zh-sticky-top-spacer
 zerohedge.com##[class^="PromoButton"]
 zerohedge.com##a[class^="endorsement"]
 zerohedge.com##aside[id^="sidebar"][class^="placement"]
@@ -89938,7 +89944,6 @@ zzzyk.com###Tinfo
 ||admin.microsoft.com/api/instrument/logclient
 ||admin25.com/ad/
 ||adminbuy.cn/images/
-||admob-app-id-*.firebaseio.com^
 ||admulti.
 ||adnkronos.com/akTracking_isf.js
 ||adnkronos.com/isf-rum/
@@ -93089,6 +93094,7 @@ zzzyk.com###Tinfo
 ||cloudfront.net*/tracker.js
 ||cloudfront.net*/trk.js
 ||cloudfront.net/*.min.css$script,third-party
+||cloudfront.net/*.webp^$domain=rophim10.tv
 ||cloudfront.net/*/*.mp3$media,redirect=noopmp3-0.1s,domain=music.amazon.*
 ||cloudfront.net/?*=$script,xmlhttprequest,other,redirect=noopjs,domain=game3rb.com
 ||cloudfront.net/?*=$script,xmlhttprequest,redirect=noopjs,domain=1cloudfile.com
@@ -94934,6 +94940,7 @@ zzzyk.com###Tinfo
 ||fanyi.baidu.com/pc/config
 ||fanyi.baidu.com/wise/afd
 ||fap.bar/p.js
+||fapadise.com/public/assets/banners/
 ||fapality.com/*.jsx
 ||fapality.com/b^
 ||fapality.com/js/initsite.js
@@ -98315,7 +98322,6 @@ zzzyk.com###Tinfo
 ||kck.st/web/track
 ||kdou.com/ad_js.php?adid=
 ||kdramahood.com/source/*car-insurance.php
-||keen.io^$third-party,domain=~keen.github.io|~keen.io
 ||keep2porn.net/templates/keep2porn/images/banerk2s.gif
 ||keep2porn.net/templates/keep2porn/images/vr300.gif
 ||keep2share.cc/images/i/$third-party
@@ -99483,6 +99489,7 @@ zzzyk.com###Tinfo
 ||mcssl.com^*/track.ashx?
 ||mcurrentlysea.info^$popup
 ||mddcloud.*/oweApi/ad/
+||mdmexclusives.com^$popup
 ||mdn.allizom.net/pong/
 ||mdsglvod-a.akamaihd.net/vod/2.0/progressive/*/x.mp4$redirect=noopmp4-1s,domain=ttv.pl
 ||mdstats.fr^$third-party
@@ -101830,6 +101837,9 @@ zzzyk.com###Tinfo
 ||poweredbyeden.com/widget/tracker/
 ||powforums.com/js/hta.php
 ||powvibeo.*/ben/$subdocument,~third-party
+||powvideo.net/bon/exonat.html
+||powvideo.net/bun/$important
+||powvideo.net/js/pu*/pu*.min.js?v=
 ||poxiao.com/template/default/images/12345.js
 ||ppcdn.it/iol/tracklib.3.js
 ||ppcnt.*/go.php?id=$popup
@@ -102720,6 +102730,7 @@ zzzyk.com###Tinfo
 ||romgoc.net/*/adblock_fuck.js
 ||roomvo.com/services/event/
 ||roosterfirework.com^$third-party
+||rophim*.tv/c-asyncjs.php^$script
 ||rotaban.
 ||rotabanner.
 ||rotator.
@@ -103037,8 +103048,6 @@ zzzyk.com###Tinfo
 ||scoot.co.uk/delivery.php
 ||scoreland.*/tranny.jpg
 ||scoreland.com/banner/
-||scores24.live/o/offers?
-||scores24.live/tvsv/offers?
 ||scoresinplay.com/366bwinad.html
 ||scoresinplay.com/366unibet.html
 ||scoutanalytics.net^$third-party
@@ -104393,6 +104402,7 @@ zzzyk.com###Tinfo
 ||streamtapeadblockuser.monster/stat/
 ||streamtapeadblockuser.xyz/stat/
 ||streamtheworld.com/imp?
+||streamxx.net/api/v*/public/normal-ads?
 ||streamyourvid.com^$popup
 ||streem.com.au^$third-party
 ||streeteasy.com/cZdhF737/init.js
@@ -105890,8 +105900,6 @@ zzzyk.com###Tinfo
 ||ustv123.com/images/axd.js
 ||utclient.utorrent.com/offers/mac-ut-adfree/i18n/en/offer.json
 ||util-*.simply-hentai.com^
-||utility.rogersmedia.com/utility.js$script,redirect=noopjs,domain=chfi.com|1067rock.ca|921citi.ca|q92sudbury.com|star959.ca|977rock.ca|979rock.ca|chez106.com|country1011.com|country1043.com|country1067.com|country1071.com|country1073.ca|country600.com|country933.com|country935.ca|easy1013.ca|jack1023.com|jack929.com|jack969.com|jack969.ca|krock1057.ca|sonic1029.com|sonicradio.ca|starfm.com|kiss1023.ca|kiss925.com|kissnorthbay.com|kissottawa.com|kissottawa.com|kisssudbury.com|kisstimmins.com|kiss917.com
-||utility.rogersmedia.com/wrapper.js
 ||utilitydive.com/static/js/prestitial.js
 ||utils.global-e.com/set?
 ||utlove02.com^$third-party
