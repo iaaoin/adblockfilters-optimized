@@ -2,8 +2,8 @@
 #!desc=每 8 个小时更新一次。规则源：AdGuard Base filter、AdGuard Chinese filter、AdGuard Mobile Ads filter、AdGuard DNS filter、AdRules DNS List、CJX's Annoyance List、EasyList、EasyList China、EasyPrivacy、xinggsf mv、jiekouAD、AWAvenue Ads Rule、DNS-Blocklists Light、OISD Basic、StevenBlack hosts、Pollock hosts。Lite 版仅针对国内域名拦截。
 #!homepage=https://github.com/217heidai/adblockfilters
 #!source=https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockshadowrocketlite.sgmodule
-#!version=20261229131431
-#!updated=2026/12/29 13:14:31
+#!version=20261230000459
+#!updated=2026/12/30 00:04:59
 
 [Rule]
 DOMAIN-SUFFIX,kwflvcdn.000dn.com,REJECT-DROP
@@ -186,6 +186,7 @@ DOMAIN-SUFFIX,papi.look.360.cn,REJECT-DROP
 DOMAIN-SUFFIX,pscan.f.360.cn,REJECT-DROP
 DOMAIN-SUFFIX,pub.se.360.cn,REJECT-DROP
 DOMAIN-SUFFIX,qurl.f.360.cn,REJECT-DROP
+DOMAIN-SUFFIX,s.360.cn,REJECT-DROP
 DOMAIN-SUFFIX,s.f.360.cn,REJECT-DROP
 DOMAIN-SUFFIX,soft.data.weather.360.cn,REJECT-DROP
 DOMAIN-SUFFIX,softdl4.360.cn,REJECT-DROP
@@ -193,7 +194,6 @@ DOMAIN-SUFFIX,stat.m.360.cn,REJECT-DROP
 DOMAIN-SUFFIX,stat.sd.360.cn,REJECT-DROP
 DOMAIN-SUFFIX,tf.360.cn,REJECT-DROP
 DOMAIN-SUFFIX,tr.p.360.cn,REJECT-DROP
-DOMAIN-SUFFIX,u.360.cn,REJECT-DROP
 DOMAIN-SUFFIX,wan.360.cn,REJECT-DROP
 DOMAIN-SUFFIX,360ads.com,REJECT-DROP
 DOMAIN-SUFFIX,cps.360buy.com,REJECT-DROP
@@ -248,6 +248,8 @@ DOMAIN-SUFFIX,4399logs.4399doc.com,REJECT-DROP
 DOMAIN-SUFFIX,a.4aqq.com,REJECT-DROP
 DOMAIN-SUFFIX,4d0m.cn,REJECT-DROP
 DOMAIN-SUFFIX,4nfesm3itf.com,REJECT-DROP
+DOMAIN-SUFFIX,ad-api.4pyun.com,REJECT-DROP
+DOMAIN-SUFFIX,ad-files.4pyun.com,REJECT-DROP
 DOMAIN-SUFFIX,4uitrrt700.com,REJECT-DROP
 DOMAIN-SUFFIX,4xr7sy3gu.com,REJECT-DROP
 DOMAIN-SUFFIX,1.5000yan.com,REJECT-DROP
@@ -515,7 +517,6 @@ DOMAIN-SUFFIX,ahui123.cn,REJECT-DROP
 DOMAIN-SUFFIX,m.ahwczn.cn,REJECT-DROP
 DOMAIN-SUFFIX,ahzxy.com,REJECT-DROP
 DOMAIN-SUFFIX,ai-kit.cn,REJECT-DROP
-DOMAIN-SUFFIX,ai-youdao.com.cn,REJECT-DROP
 DOMAIN-SUFFIX,brc.aigrammar.net,REJECT-DROP
 DOMAIN-SUFFIX,brc2.aigrammar.net,REJECT-DROP
 DOMAIN-SUFFIX,aihaoduo.cn,REJECT-DROP
@@ -788,6 +789,7 @@ DOMAIN-SUFFIX,axbdlox.cn,REJECT-DROP
 DOMAIN-SUFFIX,axvrtzk.top,REJECT-DROP
 DOMAIN-SUFFIX,axzrtlk.bond,REJECT-DROP
 DOMAIN-SUFFIX,azdxypf.cn,REJECT-DROP
+DOMAIN-SUFFIX,azsxcty.bond,REJECT-DROP
 DOMAIN-SUFFIX,azu0jytzgm.com,REJECT-DROP
 DOMAIN-SUFFIX,azxsrty.bond,REJECT-DROP
 DOMAIN-SUFFIX,b1.b2b168.com,REJECT-DROP
@@ -1000,6 +1002,7 @@ DOMAIN-SUFFIX,beelife.top,REJECT-DROP
 DOMAIN-SUFFIX,beizi.biz,REJECT-DROP
 DOMAIN-SUFFIX,smetrics.benefitcosmetics.com.cn,REJECT-DROP
 DOMAIN-SUFFIX,benyuanbaina.com,REJECT-DROP
+DOMAIN-SUFFIX,bestads.com,REJECT-DROP
 DOMAIN-SUFFIX,bestnameshop.cn,REJECT-DROP
 DOMAIN-SUFFIX,bridge.beteen.tech,REJECT-DROP
 DOMAIN-SUFFIX,betylife.com,REJECT-DROP
@@ -1113,6 +1116,7 @@ DOMAIN-SUFFIX,cc4008001935.cn,REJECT-DROP
 DOMAIN-SUFFIX,adv.ccb.com,REJECT-DROP
 DOMAIN-SUFFIX,xinge3344.cccpan.com,REJECT-DROP
 DOMAIN-SUFFIX,ad.ccement.com,REJECT-DROP
+DOMAIN-SUFFIX,btrace.ysp.cctv.cn,REJECT-DROP
 DOMAIN-SUFFIX,mtrace.ysp.cctv.cn,REJECT-DROP
 DOMAIN-SUFFIX,ad.cctv.com,REJECT-DROP
 DOMAIN-SUFFIX,httpdns.cctv.com,REJECT-DROP
@@ -1240,6 +1244,7 @@ DOMAIN-SUFFIX,adp.cnool.net,REJECT-DROP
 DOMAIN-SUFFIX,clickcount.cnool.net,REJECT-DROP
 DOMAIN-SUFFIX,ad.cnr.cn,REJECT-DROP
 DOMAIN-SUFFIX,phpstat.cntcm.com.cn,REJECT-DROP
+DOMAIN-SUFFIX,cnxad.com,REJECT-DROP
 DOMAIN-SUFFIX,cnzz.cn,REJECT-DROP
 DOMAIN-SUFFIX,cnzz.com,REJECT-DROP
 DOMAIN-SUFFIX,codenow.cn,REJECT-DROP
@@ -1303,6 +1308,7 @@ DOMAIN-SUFFIX,cpanclean.cn,REJECT-DROP
 DOMAIN-SUFFIX,cpc.cc,REJECT-DROP
 DOMAIN-SUFFIX,cpmoz.com,REJECT-DROP
 DOMAIN-SUFFIX,cbjg.cqnews.net,REJECT-DROP
+DOMAIN-SUFFIX,cradfgt.bond,REJECT-DROP
 DOMAIN-SUFFIX,crasheye.cn,REJECT-DROP
 DOMAIN-SUFFIX,crashlyticsreports-pa.googleapis.com,REJECT-DROP
 DOMAIN-SUFFIX,crf999.cn,REJECT-DROP
@@ -1540,6 +1546,7 @@ DOMAIN-SUFFIX,p2perrorlog.douyucdn.cn,REJECT-DROP
 DOMAIN-SUFFIX,p2plive-ali.douyucdn.cn,REJECT-DROP
 DOMAIN-SUFFIX,p2plive-ws.douyucdn.cn,REJECT-DROP
 DOMAIN-SUFFIX,p2plog.douyucdn.cn,REJECT-DROP
+DOMAIN-SUFFIX,rtbapi.douyucdn.cn,REJECT-DROP
 DOMAIN-SUFFIX,stun.douyucdn.cn,REJECT-DROP
 DOMAIN-SUFFIX,stun1.douyucdn.cn,REJECT-DROP
 DOMAIN-SUFFIX,dotcounter.douyutv.com,REJECT-DROP
@@ -1556,6 +1563,7 @@ DOMAIN-SUFFIX,duapp.com,REJECT-DROP
 DOMAIN-SUFFIX,duapps.com,REJECT-DROP
 DOMAIN-SUFFIX,duba.com,REJECT-DROP
 DOMAIN-SUFFIX,img.dubyc.com,REJECT-DROP
+DOMAIN-SUFFIX,ad.duoduo.link,REJECT-DROP
 DOMAIN-SUFFIX,picture.duokan.com,REJECT-DROP
 DOMAIN-SUFFIX,fm.duokanbox.com,REJECT-DROP
 DOMAIN-SUFFIX,stat.duokanbox.com,REJECT-DROP
@@ -1582,6 +1590,7 @@ DOMAIN-SUFFIX,ak.dxsvr.com,REJECT-DROP
 DOMAIN-SUFFIX,rc.dxsvr.com,REJECT-DROP
 DOMAIN-SUFFIX,tls.dxsvr.com,REJECT-DROP
 DOMAIN-SUFFIX,u.dxsvr.com,REJECT-DROP
+DOMAIN-SUFFIX,report.dxunion.cn,REJECT-DROP
 DOMAIN-SUFFIX,adsdkapi.dxys.pro,REJECT-DROP
 DOMAIN-SUFFIX,fumiad.dxys.pro,REJECT-DROP
 DOMAIN-SUFFIX,dycwt.cn,REJECT-DROP
@@ -1620,6 +1629,7 @@ DOMAIN-SUFFIX,index-lic-dp0yrbvzncv7.edgeone.dev,REJECT-DROP
 DOMAIN-SUFFIX,jge342-dp9vrjz24m7e.edgeone.dev,REJECT-DROP
 DOMAIN-SUFFIX,omo231-dpec6u22tol4.edgeone.dev,REJECT-DROP
 DOMAIN-SUFFIX,profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev,REJECT-DROP
+DOMAIN-SUFFIX,pureloginconfirmtiomtomovemessage-dpbwnbwn0obd.edgeone.dev,REJECT-DROP
 DOMAIN-SUFFIX,tisworldglobal-mercyglobals.edgeone.dev,REJECT-DROP
 DOMAIN-SUFFIX,ediuschina.com,REJECT-DROP
 DOMAIN-SUFFIX,ee99654712225.com,REJECT-DROP
@@ -1712,6 +1722,7 @@ DOMAIN-SUFFIX,smetrics.fcbarcelona.cn,REJECT-DROP
 DOMAIN-SUFFIX,dsp.fcbox.com,REJECT-DROP
 DOMAIN-SUFFIX,hugelog.fcbox.com,REJECT-DROP
 DOMAIN-SUFFIX,fdhvczd.cn,REJECT-DROP
+DOMAIN-SUFFIX,stream.feedcoopapi.com,REJECT-DROP
 DOMAIN-SUFFIX,feet-clasp.shop,REJECT-DROP
 DOMAIN-SUFFIX,1.feihua.com,REJECT-DROP
 DOMAIN-SUFFIX,wmeng.feihuadns.com,REJECT-DROP
@@ -1736,6 +1747,7 @@ DOMAIN-SUFFIX,fenshaolu.com.cn,REJECT-DROP
 DOMAIN-SUFFIX,fenxi.com,REJECT-DROP
 DOMAIN-SUFFIX,img.ferlie.net,REJECT-DROP
 DOMAIN-SUFFIX,ks.ferlytc.com,REJECT-DROP
+DOMAIN-SUFFIX,fgtkhlc.bond,REJECT-DROP
 DOMAIN-SUFFIX,21.fh21static.com,REJECT-DROP
 DOMAIN-SUFFIX,fhitagd.cn,REJECT-DROP
 DOMAIN-SUFFIX,fileh.xyz,REJECT-DROP
@@ -1751,7 +1763,6 @@ DOMAIN-SUFFIX,flash.cn,REJECT-DROP
 DOMAIN-SUFFIX,flsfzr.cn,REJECT-DROP
 DOMAIN-SUFFIX,flstudiochina.com,REJECT-DROP
 DOMAIN-SUFFIX,stats.flyingcaraivideo.com,REJECT-DROP
-DOMAIN-SUFFIX,api-flow.flyme.cn,REJECT-DROP
 DOMAIN-SUFFIX,bro.flyme.cn,REJECT-DROP
 DOMAIN-SUFFIX,t-e.flyme.cn,REJECT-DROP
 DOMAIN-SUFFIX,t-flow.flyme.cn,REJECT-DROP
@@ -1792,6 +1803,7 @@ DOMAIN-SUFFIX,smetrics.frontline.com.cn,REJECT-DROP
 DOMAIN-SUFFIX,frp8r3le9c.com,REJECT-DROP
 DOMAIN-SUFFIX,fsjjrbz.cn,REJECT-DROP
 DOMAIN-SUFFIX,fsslg.com,REJECT-DROP
+DOMAIN-SUFFIX,fsztrnk.bond,REJECT-DROP
 DOMAIN-SUFFIX,fucnm.com,REJECT-DROP
 DOMAIN-SUFFIX,fugetech.com,REJECT-DROP
 DOMAIN-SUFFIX,adm.funshion.com,REJECT-DROP
@@ -2449,7 +2461,6 @@ DOMAIN-SUFFIX,ipinyou.com.cn,REJECT-DROP
 DOMAIN-SUFFIX,iplogger.cn,REJECT-DROP
 DOMAIN-SUFFIX,ibd-as-api.iq.com,REJECT-DROP
 DOMAIN-SUFFIX,act.vip.iqiyi.com,REJECT-DROP
-DOMAIN-SUFFIX,api.cupid.iqiyi.com,REJECT-DROP
 DOMAIN-SUFFIX,apisgame.iqiyi.com,REJECT-DROP
 DOMAIN-SUFFIX,c.uaa.iqiyi.com,REJECT-DROP
 DOMAIN-SUFFIX,cards-css.iqiyi.com,REJECT-DROP
@@ -2534,6 +2545,7 @@ DOMAIN-SUFFIX,chat1.jd.com,REJECT-DROP
 DOMAIN-SUFFIX,cm.jd.com,REJECT-DROP
 DOMAIN-SUFFIX,dns.jd.com,REJECT-DROP
 DOMAIN-SUFFIX,dsp-x.jd.com,REJECT-DROP
+DOMAIN-SUFFIX,ex.m.jd.com,REJECT-DROP
 DOMAIN-SUFFIX,hermes.jd.com,REJECT-DROP
 DOMAIN-SUFFIX,im-x.jd.com,REJECT-DROP
 DOMAIN-SUFFIX,img-x.jd.com,REJECT-DROP
@@ -2551,6 +2563,7 @@ DOMAIN-SUFFIX,nfa.jd.com,REJECT-DROP
 DOMAIN-SUFFIX,orbit.jd.com,REJECT-DROP
 DOMAIN-SUFFIX,policy.jd.com,REJECT-DROP
 DOMAIN-SUFFIX,sgm-w.jd.com,REJECT-DROP
+DOMAIN-SUFFIX,sh.jd.com,REJECT-DROP
 DOMAIN-SUFFIX,skdisplay.jd.com,REJECT-DROP
 DOMAIN-SUFFIX,stat.m.jd.com,REJECT-DROP
 DOMAIN-SUFFIX,uranus.jd.com,REJECT-DROP
@@ -2593,6 +2606,7 @@ DOMAIN-SUFFIX,yqg.jobui.com,REJECT-DROP
 DOMAIN-SUFFIX,stat.joinf.com,REJECT-DROP
 DOMAIN-SUFFIX,jollyspring.com,REJECT-DROP
 DOMAIN-SUFFIX,email-ap.joneslanglasalle.com.cn,REJECT-DROP
+DOMAIN-SUFFIX,email-cm.joneslanglasalle.com.cn,REJECT-DROP
 DOMAIN-SUFFIX,telemetry.api.joox.com,REJECT-DROP
 DOMAIN-SUFFIX,cactus.joybuy.com,REJECT-DROP
 DOMAIN-SUFFIX,clk-m.joybuy.com,REJECT-DROP
@@ -2716,7 +2730,6 @@ DOMAIN-SUFFIX,beha.ksmobile.com,REJECT-DROP
 DOMAIN-SUFFIX,pgapi.ksmobile.com,REJECT-DROP
 DOMAIN-SUFFIX,ups.ksmobile.net,REJECT-DROP
 DOMAIN-SUFFIX,ws.ksmobile.net,REJECT-DROP
-DOMAIN-SUFFIX,ap-dw-collect.ksord.com,REJECT-DROP
 DOMAIN-SUFFIX,us-dw-collect.ksord.com,REJECT-DROP
 DOMAIN-SUFFIX,ic.ksosoft.com,REJECT-DROP
 DOMAIN-SUFFIX,api.kingdata.ksyun.com,REJECT-DROP
@@ -2855,6 +2868,8 @@ DOMAIN-SUFFIX,ld-analytics.ldycdn.com,REJECT-DROP
 DOMAIN-SUFFIX,banana.le.com,REJECT-DROP
 DOMAIN-SUFFIX,cherry.le.com,REJECT-DROP
 DOMAIN-SUFFIX,stat.le.com,REJECT-DROP
+DOMAIN-SUFFIX,ads-bid.leadmoad.com,REJECT-DROP
+DOMAIN-SUFFIX,adsbid.leadmoad.com,REJECT-DROP
 DOMAIN-SUFFIX,ld-analytics.leadongcdn.com,REJECT-DROP
 DOMAIN-SUFFIX,ledger-nano.com,REJECT-DROP
 DOMAIN-SUFFIX,ledger.net.cn,REJECT-DROP
@@ -2902,6 +2917,7 @@ DOMAIN-SUFFIX,static.app.m.letv.com,REJECT-DROP
 DOMAIN-SUFFIX,i0.letvimg.com,REJECT-DROP
 DOMAIN-SUFFIX,i3.letvimg.com,REJECT-DROP
 DOMAIN-SUFFIX,posthog.levacp.com,REJECT-DROP
+DOMAIN-SUFFIX,dp-collect-silver.leyuansu.com,REJECT-DROP
 DOMAIN-SUFFIX,lfjtiuy.cn,REJECT-DROP
 DOMAIN-SUFFIX,lgygy.cn,REJECT-DROP
 DOMAIN-SUFFIX,lhgwcvw.cn,REJECT-DROP
@@ -2922,6 +2938,7 @@ DOMAIN-SUFFIX,lingjunedu.com,REJECT-DROP
 DOMAIN-SUFFIX,ads.linkedin.cn,REJECT-DROP
 DOMAIN-SUFFIX,ad.linkedin.com,REJECT-DROP
 DOMAIN-SUFFIX,linkhaitao.com,REJECT-DROP
+DOMAIN-SUFFIX,adx-strategy-api.linksprox.com,REJECT-DROP
 DOMAIN-SUFFIX,litchiads.com,REJECT-DROP
 DOMAIN-SUFFIX,littlecdn.com,REJECT-DROP
 DOMAIN-SUFFIX,adbd.liuxue86.com,REJECT-DROP
@@ -3153,6 +3170,7 @@ DOMAIN-SUFFIX,abroad.api.comm.intl.miui.com,REJECT-DROP
 DOMAIN-SUFFIX,activity.browser.intl.miui.com,REJECT-DROP
 DOMAIN-SUFFIX,adv.sec.miui.com,REJECT-DROP
 DOMAIN-SUFFIX,adv.sec.intl.miui.com,REJECT-DROP
+DOMAIN-SUFFIX,ams-howl.api.intl.miui.com,REJECT-DROP
 DOMAIN-SUFFIX,api-rec.stellar.intl.miui.com,REJECT-DROP
 DOMAIN-SUFFIX,api.accelerator.intl.miui.com,REJECT-DROP
 DOMAIN-SUFFIX,api.aurogon.intl.miui.com,REJECT-DROP
@@ -3177,6 +3195,7 @@ DOMAIN-SUFFIX,child.sec.miui.com,REJECT-DROP
 DOMAIN-SUFFIX,cse.avlyun.sec.miui.com,REJECT-DROP
 DOMAIN-SUFFIX,data.sec.miui.com,REJECT-DROP
 DOMAIN-SUFFIX,data.sec.intl.miui.com,REJECT-DROP
+DOMAIN-SUFFIX,feedback.miui.com,REJECT-DROP
 DOMAIN-SUFFIX,flash.sec.miui.com,REJECT-DROP
 DOMAIN-SUFFIX,flash.sec.intl.miui.com,REJECT-DROP
 DOMAIN-SUFFIX,gamebox.sec.miui.com,REJECT-DROP
@@ -3196,6 +3215,7 @@ DOMAIN-SUFFIX,port.sec.miui.com,REJECT-DROP
 DOMAIN-SUFFIX,port.sec.intl.miui.com,REJECT-DROP
 DOMAIN-SUFFIX,r.browser.miui.com,REJECT-DROP
 DOMAIN-SUFFIX,security.browser.miui.com,REJECT-DROP
+DOMAIN-SUFFIX,sgp-howl.api.intl.miui.com,REJECT-DROP
 DOMAIN-SUFFIX,tracking.miui.com,REJECT-DROP
 DOMAIN-SUFFIX,tracking.eu.miui.com,REJECT-DROP
 DOMAIN-SUFFIX,tracking.intl.miui.com,REJECT-DROP
@@ -3316,6 +3336,7 @@ DOMAIN-SUFFIX,stat.browser.nearme.com.cn,REJECT-DROP
 DOMAIN-SUFFIX,storedl4f.nearme.com.cn,REJECT-DROP
 DOMAIN-SUFFIX,tracking.nesox.com,REJECT-DROP
 DOMAIN-SUFFIX,sea.net.edu.cn,REJECT-DROP
+DOMAIN-SUFFIX,ad.bn.netease.com,REJECT-DROP
 DOMAIN-SUFFIX,analytics.mpay.netease.com,REJECT-DROP
 DOMAIN-SUFFIX,da.netease.com,REJECT-DROP
 DOMAIN-SUFFIX,httpdns-sdk.n.netease.com,REJECT-DROP
@@ -3378,6 +3399,7 @@ DOMAIN-SUFFIX,obsworks.com,REJECT-DROP
 DOMAIN-SUFFIX,obv3epx22d.com,REJECT-DROP
 DOMAIN-SUFFIX,analytics.oceanengine.com,REJECT-DROP
 DOMAIN-SUFFIX,lf-event-manager.oceanengine.com,REJECT-DROP
+DOMAIN-SUFFIX,odsfhlz.bond,REJECT-DROP
 DOMAIN-SUFFIX,oeazxrs.bond,REJECT-DROP
 DOMAIN-SUFFIX,offerstrack.net,REJECT-DROP
 DOMAIN-SUFFIX,offie-wps.com.cn,REJECT-DROP
@@ -3411,6 +3433,7 @@ DOMAIN-SUFFIX,httpdns.push.oppomobile.com,REJECT-DROP
 DOMAIN-SUFFIX,optimix.asia,REJECT-DROP
 DOMAIN-SUFFIX,oqyiapj.cn,REJECT-DROP
 DOMAIN-SUFFIX,orcaslicer.cn,REJECT-DROP
+DOMAIN-SUFFIX,orvistz.bond,REJECT-DROP
 DOMAIN-SUFFIX,visit.oschina.net,REJECT-DROP
 DOMAIN-SUFFIX,ad.otomedream.com,REJECT-DROP
 DOMAIN-SUFFIX,oupeng.com,REJECT-DROP
@@ -3621,7 +3644,6 @@ DOMAIN-SUFFIX,aegis.qq.com,REJECT-DROP
 DOMAIN-SUFFIX,analy.qq.com,REJECT-DROP
 DOMAIN-SUFFIX,analytics.map.qq.com,REJECT-DROP
 DOMAIN-SUFFIX,api.youtu.qq.com,REJECT-DROP
-DOMAIN-SUFFIX,apikey.map.qq.com,REJECT-DROP
 DOMAIN-SUFFIX,appcfg.v.qq.com,REJECT-DROP
 DOMAIN-SUFFIX,applog.reader.qq.com,REJECT-DROP
 DOMAIN-SUFFIX,appsupport.qq.com,REJECT-DROP
@@ -3777,6 +3799,7 @@ DOMAIN-SUFFIX,adlaunch.qtfm.cn,REJECT-DROP
 DOMAIN-SUFFIX,api-zhibo.qtfm.cn,REJECT-DROP
 DOMAIN-SUFFIX,upload-up.qtfm.cn,REJECT-DROP
 DOMAIN-SUFFIX,qtmdzsj.cn,REJECT-DROP
+DOMAIN-SUFFIX,aa.qualcomm.cn,REJECT-DROP
 DOMAIN-SUFFIX,saa.qualcomm.cn,REJECT-DROP
 DOMAIN-SUFFIX,quanmama.com,REJECT-DROP
 DOMAIN-SUFFIX,rhtc.quanminyouxi.cn,REJECT-DROP
@@ -3841,6 +3864,7 @@ DOMAIN-SUFFIX,rabuagc.cn,REJECT-DROP
 DOMAIN-SUFFIX,luaqxb.rainso.com,REJECT-DROP
 DOMAIN-SUFFIX,eventv1.leidong.rayenergytech.com,REJECT-DROP
 DOMAIN-SUFFIX,rayjump.com,REJECT-DROP
+DOMAIN-SUFFIX,rbioclv.cn,REJECT-DROP
 DOMAIN-SUFFIX,rcqmvmq.cn,REJECT-DROP
 DOMAIN-SUFFIX,rdbousn.cn,REJECT-DROP
 DOMAIN-SUFFIX,reachmax.cn,REJECT-DROP
@@ -3872,6 +3896,7 @@ DOMAIN-SUFFIX,richh.cn,REJECT-DROP
 DOMAIN-SUFFIX,ad.richmob.cn,REJECT-DROP
 DOMAIN-SUFFIX,bi-tracker-global.rivergame.net,REJECT-DROP
 DOMAIN-SUFFIX,rkcfmfm97.com,REJECT-DROP
+DOMAIN-SUFFIX,rljjt.cn,REJECT-DROP
 DOMAIN-SUFFIX,apm-fe.rnote.com,REJECT-DROP
 DOMAIN-SUFFIX,tags.roberthalf.cn,REJECT-DROP
 DOMAIN-SUFFIX,a.rohde-schwarz.com.cn,REJECT-DROP
@@ -3890,6 +3915,7 @@ DOMAIN-SUFFIX,rtbasia.com,REJECT-DROP
 DOMAIN-SUFFIX,rtbmax.com,REJECT-DROP
 DOMAIN-SUFFIX,rtbwave.com,REJECT-DROP
 DOMAIN-SUFFIX,rtcxzso.bond,REJECT-DROP
+DOMAIN-SUFFIX,rtsdfgk.bond,REJECT-DROP
 DOMAIN-SUFFIX,rua50s4es8.com,REJECT-DROP
 DOMAIN-SUFFIX,ds.ruanwengfa.com,REJECT-DROP
 DOMAIN-SUFFIX,rui61.cn,REJECT-DROP
@@ -3976,6 +4002,7 @@ DOMAIN-SUFFIX,ads-shopping.shouqianba.com,REJECT-DROP
 DOMAIN-SUFFIX,colllog.shrkar.com,REJECT-DROP
 DOMAIN-SUFFIX,shuiguo.com,REJECT-DROP
 DOMAIN-SUFFIX,ad.shunchangzhixing.com,REJECT-DROP
+DOMAIN-SUFFIX,report.shunchangzhixing.com,REJECT-DROP
 DOMAIN-SUFFIX,js.shunqi.com,REJECT-DROP
 DOMAIN-SUFFIX,shuzilm.cn,REJECT-DROP
 DOMAIN-SUFFIX,ads-monitoring.shziyi.com,REJECT-DROP
@@ -4036,7 +4063,6 @@ DOMAIN-SUFFIX,slog.sina.com.cn,REJECT-DROP
 DOMAIN-SUFFIX,woocall.sina.com.cn,REJECT-DROP
 DOMAIN-SUFFIX,s3.pfp.sina.net,REJECT-DROP
 DOMAIN-SUFFIX,ad.us.sinaimg.cn,REJECT-DROP
-DOMAIN-SUFFIX,ads.sinaimg.cn,REJECT-DROP
 DOMAIN-SUFFIX,newspush.sinajs.cn,REJECT-DROP
 DOMAIN-SUFFIX,rs.sinajs.cn,REJECT-DROP
 DOMAIN-SUFFIX,tjs.sjs.sinajs.cn,REJECT-DROP
@@ -4088,7 +4114,6 @@ DOMAIN-SUFFIX,applog.snssdk.com,REJECT-DROP
 DOMAIN-SUFFIX,bds.snssdk.com,REJECT-DROP
 DOMAIN-SUFFIX,extlog.snssdk.com,REJECT-DROP
 DOMAIN-SUFFIX,gecko.snssdk.com,REJECT-DROP
-DOMAIN-SUFFIX,i.snssdk.com,REJECT-DROP
 DOMAIN-SUFFIX,ib.snssdk.com,REJECT-DROP
 DOMAIN-SUFFIX,jsb.snssdk.com,REJECT-DROP
 DOMAIN-SUFFIX,log.snssdk.com,REJECT-DROP
@@ -4242,6 +4267,7 @@ DOMAIN-SUFFIX,pco-sm-log.tantanapp.com,REJECT-DROP
 DOMAIN-SUFFIX,report.tantanapp.com,REJECT-DROP
 DOMAIN-SUFFIX,seiya.tantanapp.com,REJECT-DROP
 DOMAIN-SUFFIX,tanv.com,REJECT-DROP
+DOMAIN-SUFFIX,bdlog.tanx.com,REJECT-DROP
 DOMAIN-SUFFIX,cdn.tanx.com,REJECT-DROP
 DOMAIN-SUFFIX,click.tanx.com,REJECT-DROP
 DOMAIN-SUFFIX,cms.tanx.com,REJECT-DROP
@@ -4477,9 +4503,12 @@ DOMAIN-SUFFIX,trafficjam.cn,REJECT-DROP
 DOMAIN-SUFFIX,transition.org.cn,REJECT-DROP
 DOMAIN-SUFFIX,ubt-sin.tripcdn.com,REJECT-DROP
 DOMAIN-SUFFIX,ta.trs.cn,REJECT-DROP
+DOMAIN-SUFFIX,truly0-corrupti55.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly0-sit7.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly1-excepturi91.cfd,REJECT-DROP
+DOMAIN-SUFFIX,truly1-numquam10.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly1-quam7.cfd,REJECT-DROP
+DOMAIN-SUFFIX,truly1-sapiente29.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly2-est68.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly2-impedit23.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly3-enim14.cfd,REJECT-DROP
@@ -4487,10 +4516,15 @@ DOMAIN-SUFFIX,truly3-tempore86.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly4-aut93.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly4-enim72.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly4-modi90.cfd,REJECT-DROP
+DOMAIN-SUFFIX,truly5-adipisci99.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly5-nulla49.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly5-praesentium82.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly5-voluptates46.cfd,REJECT-DROP
+DOMAIN-SUFFIX,truly6-natus22.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly6-sequi12.cfd,REJECT-DROP
+DOMAIN-SUFFIX,truly7-aliquam59.cfd,REJECT-DROP
+DOMAIN-SUFFIX,truly7-itaque2.cfd,REJECT-DROP
+DOMAIN-SUFFIX,truly7-molestiae31.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly7-perferendis75.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly8-ad24.cfd,REJECT-DROP
 DOMAIN-SUFFIX,truly8-aut75.cfd,REJECT-DROP
@@ -4947,6 +4981,7 @@ DOMAIN-SUFFIX,w97nv5ibv4.com,REJECT-DROP
 DOMAIN-SUFFIX,tongdun-fingerprint.walmartmobile.cn,REJECT-DROP
 DOMAIN-SUFFIX,analytics.med.wanfangdata.com.cn,REJECT-DROP
 DOMAIN-SUFFIX,medad.med.wanfangdata.com.cn,REJECT-DROP
+DOMAIN-SUFFIX,wangbiaowangzhan.cn,REJECT-DROP
 DOMAIN-SUFFIX,mlog.wangsu.com,REJECT-DROP
 DOMAIN-SUFFIX,analytics.wangzhanmao.com,REJECT-DROP
 DOMAIN-SUFFIX,analytics.wanmei.com,REJECT-DROP
@@ -5086,6 +5121,7 @@ DOMAIN-SUFFIX,vhs.wwstat.com,REJECT-DROP
 DOMAIN-SUFFIX,1500020991.vodplayer.wxamedia.com,REJECT-DROP
 DOMAIN-SUFFIX,1500022744.vodplayer.wxamedia.com,REJECT-DROP
 DOMAIN-SUFFIX,1500026601.vodplayer.wxamedia.com,REJECT-DROP
+DOMAIN-SUFFIX,report-online.sh.wxgateway.com,REJECT-DROP
 DOMAIN-SUFFIX,wy213.com,REJECT-DROP
 DOMAIN-SUFFIX,x4hu95mh0t.com,REJECT-DROP
 DOMAIN-SUFFIX,xazbts.com,REJECT-DROP
@@ -5353,6 +5389,7 @@ DOMAIN-SUFFIX,yhbsk.cn,REJECT-DROP
 DOMAIN-SUFFIX,yhcu.cn,REJECT-DROP
 DOMAIN-SUFFIX,yhdm.hl.cn,REJECT-DROP
 DOMAIN-SUFFIX,yhz18.com,REJECT-DROP
+DOMAIN-SUFFIX,ad.yicai.com,REJECT-DROP
 DOMAIN-SUFFIX,analytics.yicai.com,REJECT-DROP
 DOMAIN-SUFFIX,yicha.cn,REJECT-DROP
 DOMAIN-SUFFIX,applog.yiche.com,REJECT-DROP
@@ -5612,6 +5649,7 @@ DOMAIN-SUFFIX,polaris5-normal-lq.zijieapi.com,REJECT-DROP
 DOMAIN-SUFFIX,polaris5-normal-xh.zijieapi.com,REJECT-DROP
 DOMAIN-SUFFIX,polaris5-normal-zb.zijieapi.com,REJECT-DROP
 DOMAIN-SUFFIX,saveu5-normal-lq.zijieapi.com,REJECT-DROP
+DOMAIN-SUFFIX,scalpel-perf.zijieapi.com,REJECT-DROP
 DOMAIN-SUFFIX,starkgame.zijieapi.com,REJECT-DROP
 DOMAIN-SUFFIX,timon.zijieapi.com,REJECT-DROP
 DOMAIN-SUFFIX,tnc0-aliec2.zijieapi.com,REJECT-DROP
@@ -5648,6 +5686,7 @@ DOMAIN-SUFFIX,zowralr.cn,REJECT-DROP
 DOMAIN-SUFFIX,mail.zp100.com,REJECT-DROP
 DOMAIN-SUFFIX,zqmhl8lgj.com,REJECT-DROP
 DOMAIN-SUFFIX,zsjxwj.com,REJECT-DROP
+DOMAIN-SUFFIX,zsmobi.com,REJECT-DROP
 DOMAIN-SUFFIX,zu9srbxg0t.com,REJECT-DROP
 DOMAIN-SUFFIX,ad.zui.com,REJECT-DROP
 DOMAIN-SUFFIX,ad.zuimeitianqi.com,REJECT-DROP
